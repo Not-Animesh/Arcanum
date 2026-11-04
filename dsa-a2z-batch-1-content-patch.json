@@ -1,0 +1,4454 @@
+{
+  "batch": 1,
+  "range": {
+    "from": 1,
+    "to": 50
+  },
+  "authorship": "independent",
+  "problems": [
+    {
+      "id": "a2z-401",
+      "order": 1,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print an n by n square of asterisks. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "* * *\n* * *\n* * *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern1",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern1(n: int) -> list[str]",
+          "javascript": "pattern1(n: number) -> string[]",
+          "typescript": "pattern1(n: number) -> string[]",
+          "java": "pattern1(n: int) -> String[]",
+          "cpp": "pattern1(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern1(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern1(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern1(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern1(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern1(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "* * *\n* * *\n* * *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-412",
+      "order": 2,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned right triangle: row i contains i asterisks. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "*\n* *\n* * *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern2",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern2(n: int) -> list[str]",
+          "javascript": "pattern2(n: number) -> string[]",
+          "typescript": "pattern2(n: number) -> string[]",
+          "java": "pattern2(n: int) -> String[]",
+          "cpp": "pattern2(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern2(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern2(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern2(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern2(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern2(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "*\n* *\n* * *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-416",
+      "order": 3,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned right triangle: row i contains the integers 1 through i, separated by spaces. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "1\n1 2\n1 2 3",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern3",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern3(n: int) -> list[str]",
+          "javascript": "pattern3(n: number) -> string[]",
+          "typescript": "pattern3(n: number) -> string[]",
+          "java": "pattern3(n: int) -> String[]",
+          "cpp": "pattern3(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern3(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern3(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern3(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern3(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern3(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "1\n1 2\n1 2 3",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-417",
+      "order": 4,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned right triangle: row i contains the number i repeated i times. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "1\n2 2\n3 3 3",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern4",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern4(n: int) -> list[str]",
+          "javascript": "pattern4(n: number) -> string[]",
+          "typescript": "pattern4(n: number) -> string[]",
+          "java": "pattern4(n: int) -> String[]",
+          "cpp": "pattern4(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern4(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern4(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern4(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern4(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern4(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "1\n2 2\n3 3 3",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-418",
+      "order": 5,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print an inverted left-aligned triangle: row i contains n - i + 1 asterisks. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "* * *\n* *\n*",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern5",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern5(n: int) -> list[str]",
+          "javascript": "pattern5(n: number) -> string[]",
+          "typescript": "pattern5(n: number) -> string[]",
+          "java": "pattern5(n: int) -> String[]",
+          "cpp": "pattern5(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern5(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern5(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern5(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern5(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern5(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "* * *\n* *\n*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-419",
+      "order": 6,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print an inverted left-aligned number triangle: row i contains 1 through n - i + 1. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "1 2 3\n1 2\n1",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern6",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern6(n: int) -> list[str]",
+          "javascript": "pattern6(n: number) -> string[]",
+          "typescript": "pattern6(n: number) -> string[]",
+          "java": "pattern6(n: int) -> String[]",
+          "cpp": "pattern6(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern6(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern6(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern6(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern6(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern6(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "1 2 3\n1 2\n1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-420",
+      "order": 7,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a centered pyramid of asterisks with n rows; row i has i stars and n - i leading spaces. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  *\n * *\n* * *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern7",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern7(n: int) -> list[str]",
+          "javascript": "pattern7(n: number) -> string[]",
+          "typescript": "pattern7(n: number) -> string[]",
+          "java": "pattern7(n: int) -> String[]",
+          "cpp": "pattern7(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern7(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern7(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern7(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern7(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern7(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  *\n * *\n* * *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-421",
+      "order": 8,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print an inverted centered pyramid of asterisks with n rows. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "* * *\n * *\n  *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern8",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern8(n: int) -> list[str]",
+          "javascript": "pattern8(n: number) -> string[]",
+          "typescript": "pattern8(n: number) -> string[]",
+          "java": "pattern8(n: int) -> String[]",
+          "cpp": "pattern8(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern8(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern8(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern8(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern8(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern8(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "* * *\n * *\n  *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-422",
+      "order": 9,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a diamond of asterisks: a centered pyramid followed by its inverted lower half, without duplicating the middle row. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  *\n * *\n* * *\n * *\n  *",
+            "explanation": "The output contains 5 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern9",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern9(n: int) -> list[str]",
+          "javascript": "pattern9(n: number) -> string[]",
+          "typescript": "pattern9(n: number) -> string[]",
+          "java": "pattern9(n: int) -> String[]",
+          "cpp": "pattern9(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern9(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern9(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern9(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern9(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern9(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  *\n * *\n* * *\n * *\n  *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-402",
+      "order": 10,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a centered number pyramid. Row i contains 1 through i and then i - 1 down to 1. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  1\n 1 2 1\n1 2 3 2 1",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern10",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern10(n: int) -> list[str]",
+          "javascript": "pattern10(n: number) -> string[]",
+          "typescript": "pattern10(n: number) -> string[]",
+          "java": "pattern10(n: int) -> String[]",
+          "cpp": "pattern10(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern10(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern10(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern10(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern10(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern10(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  1\n 1 2 1\n1 2 3 2 1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-403",
+      "order": 11,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a binary triangle. Row i has i values; the first value is 1 on odd rows and 0 on even rows, and values alternate across the row. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "1\n0 1\n1 0 1",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern11",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern11(n: int) -> list[str]",
+          "javascript": "pattern11(n: number) -> string[]",
+          "typescript": "pattern11(n: number) -> string[]",
+          "java": "pattern11(n: int) -> String[]",
+          "cpp": "pattern11(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern11(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern11(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern11(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern11(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern11(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "1\n0 1\n1 0 1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-404",
+      "order": 12,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned alphabet triangle. Row i contains A through the i-th letter. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "A\nA B\nA B C",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern12",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern12(n: int) -> list[str]",
+          "javascript": "pattern12(n: number) -> string[]",
+          "typescript": "pattern12(n: number) -> string[]",
+          "java": "pattern12(n: int) -> String[]",
+          "cpp": "pattern12(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern12(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern12(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern12(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern12(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern12(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "A\nA B\nA B C",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-405",
+      "order": 13,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned alphabet triangle. Row i repeats the row's letter i times (A, then B B, then C C C, and so on). Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "A\nB B\nC C C",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern13",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern13(n: int) -> list[str]",
+          "javascript": "pattern13(n: number) -> string[]",
+          "typescript": "pattern13(n: number) -> string[]",
+          "java": "pattern13(n: int) -> String[]",
+          "cpp": "pattern13(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern13(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern13(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern13(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern13(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern13(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "A\nB B\nC C C",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-406",
+      "order": 14,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a left-aligned continuous alphabet triangle. Fill rows of lengths 1, 2, ..., n using consecutive letters, wrapping after Z to A. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "A\nB C\nD E F",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern14",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern14(n: int) -> list[str]",
+          "javascript": "pattern14(n: number) -> string[]",
+          "typescript": "pattern14(n: number) -> string[]",
+          "java": "pattern14(n: int) -> String[]",
+          "cpp": "pattern14(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern14(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern14(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern14(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern14(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern14(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "A\nB C\nD E F",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-407",
+      "order": 15,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print an inverted alphabet triangle. Row i starts at the (i-th) letter and descends to A; the first row starts at the n-th letter. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "C B A\nB A\nA",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern15",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern15(n: int) -> list[str]",
+          "javascript": "pattern15(n: number) -> string[]",
+          "typescript": "pattern15(n: number) -> string[]",
+          "java": "pattern15(n: int) -> String[]",
+          "cpp": "pattern15(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern15(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern15(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern15(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern15(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern15(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "C B A\nB A\nA",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-408",
+      "order": 16,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a centered alphabet palindrome pyramid. Row i prints A through the i-th letter, then descends back to A. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  A\n A B A\nA B C B A",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern16",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern16(n: int) -> list[str]",
+          "javascript": "pattern16(n: number) -> string[]",
+          "typescript": "pattern16(n: number) -> string[]",
+          "java": "pattern16(n: int) -> String[]",
+          "cpp": "pattern16(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern16(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern16(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern16(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern16(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern16(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  A\n A B A\nA B C B A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-409",
+      "order": 17,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a diamond using the alphabet palindrome pyramid shape, expanding to n rows and contracting without repeating the middle row. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  A\n A B A\nA B C B A\nA B A\n A",
+            "explanation": "The output contains 5 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern17",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern17(n: int) -> list[str]",
+          "javascript": "pattern17(n: number) -> string[]",
+          "typescript": "pattern17(n: number) -> string[]",
+          "java": "pattern17(n: int) -> String[]",
+          "cpp": "pattern17(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern17(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern17(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern17(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern17(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern17(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  A\n A B A\nA B C B A\nA B A\n A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "A",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-410",
+      "order": 18,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a hollow n by n square of asterisks; only the border cells are stars. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "* * *\n*   *\n* * *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern18",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern18(n: int) -> list[str]",
+          "javascript": "pattern18(n: number) -> string[]",
+          "typescript": "pattern18(n: number) -> string[]",
+          "java": "pattern18(n: int) -> String[]",
+          "cpp": "pattern18(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern18(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern18(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern18(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern18(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern18(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "* * *\n*   *\n* * *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-411",
+      "order": 19,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a symmetric butterfly. For each row, print an increasing left star wing, a shrinking middle gap, and a matching right wing; then mirror the rows. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "*    *\n**  **\n******\n**  **\n*    *",
+            "explanation": "The output contains 5 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern19",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern19(n: int) -> list[str]",
+          "javascript": "pattern19(n: number) -> string[]",
+          "typescript": "pattern19(n: number) -> string[]",
+          "java": "pattern19(n: int) -> String[]",
+          "cpp": "pattern19(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern19(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern19(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern19(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern19(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern19(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "*    *\n**  **\n******\n**  **\n*    *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "**",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-413",
+      "order": 20,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a symmetric number crown. Row i prints 1 through i, a centered gap, then i down to 1. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "1     1\n1 2   2 1\n1 2 3 3 2 1",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern20",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern20(n: int) -> list[str]",
+          "javascript": "pattern20(n: number) -> string[]",
+          "typescript": "pattern20(n: number) -> string[]",
+          "java": "pattern20(n: int) -> String[]",
+          "cpp": "pattern20(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern20(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern20(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern20(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern20(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern20(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "1     1\n1 2   2 1\n1 2 3 3 2 1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1 1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-414",
+      "order": 21,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a hollow hourglass/star pattern: a full top and bottom row, with inward-sloping star borders and spaces inside. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "* * * * *\n* *       * *\n* * * * *",
+            "explanation": "The output contains 3 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern21",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern21(n: int) -> list[str]",
+          "javascript": "pattern21(n: number) -> string[]",
+          "typescript": "pattern21(n: number) -> string[]",
+          "java": "pattern21(n: int) -> String[]",
+          "cpp": "pattern21(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern21(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern21(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern21(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern21(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern21(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "* * * * *\n* *       * *\n* * * * *",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "*",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-415",
+      "order": 22,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n, generate and return the Print a symmetric palindromic number diamond: rows increase from 1..n and then decrease, each row centered with descending numbers after the peak. Return one string per output row, with no trailing spaces on any row.",
+        "inputFormat": "A single integer n.",
+        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "examples": [
+          {
+            "input": "3",
+            "output": "  1\n 1 2 1\n1 2 3 2 1\n 1 2 1\n  1",
+            "explanation": "The output contains 5 rows for n = 3."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 25",
+          "Use the exact row order and spacing illustrated by the sample."
+        ],
+        "complexity": {
+          "time": "O(n^2)",
+          "space": "O(n^2) for the returned rows"
+        },
+        "hints": [
+          "Build the output one row at a time.",
+          "Use loops for row positions and inner loops for characters or values.",
+          "Avoid trailing spaces; include only spaces that are part of the pattern."
+        ],
+        "topics": [
+          "patterns",
+          "nested loops",
+          "string construction"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "pattern22",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "string[]"
+        },
+        "signatures": {
+          "python": "pattern22(n: int) -> list[str]",
+          "javascript": "pattern22(n: number) -> string[]",
+          "typescript": "pattern22(n: number) -> string[]",
+          "java": "pattern22(n: int) -> String[]",
+          "cpp": "pattern22(n: int) -> vector<string>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def pattern22(self, n: int) -> list[str]:\n        # TODO: implement\n        pass",
+          "javascript": "function pattern22(n) {\n  // TODO: implement\n}",
+          "typescript": "function pattern22(n: number): string[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String[] pattern22(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern22(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact-lines",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3",
+            "expectedOutput": "  1\n 1 2 1\n1 2 3 2 1\n 1 2 1\n  1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-367",
+      "order": 23,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given a non-negative integer n, return the number of decimal digits in n. Treat 0 as having one digit.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "0",
+            "output": "1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "5072",
+            "output": "4",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^18"
+        ],
+        "complexity": {
+          "time": "O(log10(n))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Repeatedly divide by 10 and count the iterations.",
+          "Handle n = 0 before the loop."
+        ],
+        "topics": [
+          "math",
+          "digit manipulation"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "countDigits",
+          "params": [
+            {
+              "name": "n",
+              "type": "long"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "countDigits(n: int) -> int",
+          "javascript": "countDigits(n: number) -> number",
+          "typescript": "countDigits(n: number) -> number",
+          "java": "countDigits(n: long) -> int",
+          "cpp": "countDigits(n: long long) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def countDigits(self, n: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function countDigits(n) {\n  // TODO: implement\n}",
+          "typescript": "function countDigits(n: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int countDigits(long n) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countDigits(long long n) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "0",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "5072",
+            "expectedOutput": "4",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-368",
+      "order": 24,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given a non-negative integer n, count how many of its decimal digits are odd.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "13520",
+            "output": "3",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "2468",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^18"
+        ],
+        "complexity": {
+          "time": "O(log10(n))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Extract the last digit with n % 10.",
+          "A digit is odd when digit % 2 != 0."
+        ],
+        "topics": [
+          "math",
+          "digit manipulation"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "countOddDigits",
+          "params": [
+            {
+              "name": "n",
+              "type": "long"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "countOddDigits(n: int) -> int",
+          "javascript": "countOddDigits(n: number) -> number",
+          "typescript": "countOddDigits(n: number) -> number",
+          "java": "countOddDigits(n: long) -> int",
+          "cpp": "countOddDigits(n: long long) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def countOddDigits(self, n: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function countOddDigits(n) {\n  // TODO: implement\n}",
+          "typescript": "function countOddDigits(n: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int countOddDigits(long n) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countOddDigits(long long n) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "13520",
+            "expectedOutput": "3",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "2468",
+            "expectedOutput": "0",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-376",
+      "order": 25,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Reverse the decimal digits of a signed 32-bit integer. If the reversed value is outside the signed 32-bit range [-2^31, 2^31 - 1], return 0.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "123",
+            "output": "321",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "-120",
+            "output": "-21",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "1534236469",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "-2^31 <= x <= 2^31 - 1"
+        ],
+        "complexity": {
+          "time": "O(log10(|x|))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Separate the sign from the magnitude.",
+          "Check overflow before appending each digit."
+        ],
+        "topics": [
+          "math",
+          "integer overflow"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "reverseInteger",
+          "params": [
+            {
+              "name": "x",
+              "type": "int"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "reverseInteger(x: int) -> int",
+          "javascript": "reverseInteger(x: number) -> number",
+          "typescript": "reverseInteger(x: number) -> number",
+          "java": "reverseInteger(x: int) -> int",
+          "cpp": "reverseInteger(x: int) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def reverseInteger(self, x: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function reverseInteger(x) {\n  // TODO: implement\n}",
+          "typescript": "function reverseInteger(x: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int reverseInteger(int x) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int reverseInteger(int x) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "123",
+            "expectedOutput": "321",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "-120",
+            "expectedOutput": "-21",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-374",
+      "order": 26,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if the given integer reads the same from left to right and right to left; otherwise return false. Negative numbers are not palindromes.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "121",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "-121",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "10",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "-2^31 <= x <= 2^31 - 1"
+        ],
+        "complexity": {
+          "time": "O(log10(x))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "A negative number cannot be a palindrome.",
+          "You can reverse only half the digits to avoid overflow."
+        ],
+        "topics": [
+          "math",
+          "palindrome"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isPalindromeNumber",
+          "params": [
+            {
+              "name": "x",
+              "type": "int"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isPalindromeNumber(x: int) -> bool",
+          "javascript": "isPalindromeNumber(x: number) -> boolean",
+          "typescript": "isPalindromeNumber(x: number) -> boolean",
+          "java": "isPalindromeNumber(x: int) -> boolean",
+          "cpp": "isPalindromeNumber(x: int) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isPalindromeNumber(self, x: int) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isPalindromeNumber(x) {\n  // TODO: implement\n}",
+          "typescript": "function isPalindromeNumber(x: number): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isPalindromeNumber(int x) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPalindromeNumber(int x) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "121",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "-121",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-375",
+      "order": 27,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given a non-negative integer n, return its largest decimal digit. Return 0 when n is 0.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "57241",
+            "output": "7",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "0",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^18"
+        ],
+        "complexity": {
+          "time": "O(log10(n))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Inspect each last digit using modulo 10.",
+          "Keep the maximum digit seen so far."
+        ],
+        "topics": [
+          "math",
+          "digit manipulation"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "largestDigit",
+          "params": [
+            {
+              "name": "n",
+              "type": "long"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "largestDigit(n: int) -> int",
+          "javascript": "largestDigit(n: number) -> number",
+          "typescript": "largestDigit(n: number) -> number",
+          "java": "largestDigit(n: long) -> int",
+          "cpp": "largestDigit(n: long long) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def largestDigit(self, n: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function largestDigit(n) {\n  // TODO: implement\n}",
+          "typescript": "function largestDigit(n: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int largestDigit(long n) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int largestDigit(long long n) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "57241",
+            "expectedOutput": "7",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "0",
+            "expectedOutput": "0",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-371",
+      "order": 28,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given an integer n where 0 <= n <= 18, return n factorial (n!).",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "5",
+            "output": "120",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "0",
+            "output": "1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 18"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Start the result at 1.",
+          "Multiply by every integer from 2 through n."
+        ],
+        "topics": [
+          "math",
+          "factorial"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "factorial",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "long"
+        },
+        "signatures": {
+          "python": "factorial(n: int) -> int",
+          "javascript": "factorial(n: number) -> number",
+          "typescript": "factorial(n: number) -> number",
+          "java": "factorial(n: int) -> long",
+          "cpp": "factorial(n: int) -> long long"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def factorial(self, n: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function factorial(n) {\n  // TODO: implement\n}",
+          "typescript": "function factorial(n: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public long factorial(int n) {\n        // TODO: implement\n        return 0L;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long factorial(int n) {\n        // TODO: implement\n        return 0LL;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "5",
+            "expectedOutput": "120",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "0",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-366",
+      "order": 29,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "A non-negative integer is an Armstrong number if it equals the sum of each of its digits raised to the number of digits. Return true if n is an Armstrong number.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "153",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "9474",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "123",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(d)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Count the digits first.",
+          "For each digit d, add d raised to that digit count."
+        ],
+        "topics": [
+          "math",
+          "number theory"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isArmstrong",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isArmstrong(n: int) -> bool",
+          "javascript": "isArmstrong(n: number) -> boolean",
+          "typescript": "isArmstrong(n: number) -> boolean",
+          "java": "isArmstrong(n: int) -> boolean",
+          "cpp": "isArmstrong(n: int) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isArmstrong(self, n: int) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isArmstrong(n) {\n  // TODO: implement\n}",
+          "typescript": "function isArmstrong(n: number): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isArmstrong(int n) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isArmstrong(int n) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "153",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "9474",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-364",
+      "order": 30,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "A positive integer is perfect when the sum of its positive proper divisors (all positive divisors smaller than the number) equals the number. Return true if n is perfect.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "6",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "28",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "12",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(sqrt(n))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "1 is not a perfect number.",
+          "Check divisor pairs only up to the square root."
+        ],
+        "topics": [
+          "math",
+          "divisors"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isPerfectNumber",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isPerfectNumber(n: int) -> bool",
+          "javascript": "isPerfectNumber(n: number) -> boolean",
+          "typescript": "isPerfectNumber(n: number) -> boolean",
+          "java": "isPerfectNumber(n: int) -> boolean",
+          "cpp": "isPerfectNumber(n: int) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isPerfectNumber(self, n: int) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isPerfectNumber(n) {\n  // TODO: implement\n}",
+          "typescript": "function isPerfectNumber(n: number): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isPerfectNumber(int n) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPerfectNumber(int n) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "6",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "28",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-365",
+      "order": 31,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if n is a prime number, meaning n has exactly two positive divisors: 1 and itself.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "2",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "17",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "1",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(sqrt(n))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Numbers below 2 are not prime.",
+          "If a divisor d exists, a paired divisor is at most sqrt(n)."
+        ],
+        "topics": [
+          "math",
+          "prime numbers"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isPrime",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isPrime(n: int) -> bool",
+          "javascript": "isPrime(n: number) -> boolean",
+          "typescript": "isPrime(n: number) -> boolean",
+          "java": "isPrime(n: int) -> boolean",
+          "cpp": "isPrime(n: int) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isPrime(self, n: int) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isPrime(n) {\n  // TODO: implement\n}",
+          "typescript": "function isPrime(n: number): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isPrime(int n) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPrime(int n) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "2",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "17",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-369",
+      "order": 32,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the number of prime integers in the inclusive range [2, n].",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "10",
+            "output": "4",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "1",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= n <= 10^6"
+        ],
+        "complexity": {
+          "time": "O(n log log n)",
+          "space": "O(n)"
+        },
+        "hints": [
+          "Use the Sieve of Eratosthenes.",
+          "When marking multiples of p, start at p * p."
+        ],
+        "topics": [
+          "math",
+          "sieve",
+          "prime numbers"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "countPrimesUpToN",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "countPrimesUpToN(n: int) -> int",
+          "javascript": "countPrimesUpToN(n: number) -> number",
+          "typescript": "countPrimesUpToN(n: number) -> number",
+          "java": "countPrimesUpToN(n: int) -> int",
+          "cpp": "countPrimesUpToN(n: int) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def countPrimesUpToN(self, n: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function countPrimesUpToN(n) {\n  // TODO: implement\n}",
+          "typescript": "function countPrimesUpToN(n: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int countPrimesUpToN(int n) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countPrimesUpToN(int n) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "10",
+            "expectedOutput": "4",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "0",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-372",
+      "order": 33,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the greatest common divisor (GCD) of two non-negative integers a and b.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "12 18",
+            "output": "6",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "7 0",
+            "output": "7",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= a, b <= 10^18",
+          "At least one of a and b is positive."
+        ],
+        "complexity": {
+          "time": "O(log(min(a,b)))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Use the Euclidean algorithm.",
+          "Replace (a, b) with (b, a % b) until b becomes 0."
+        ],
+        "topics": [
+          "math",
+          "gcd",
+          "euclidean algorithm"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "gcd",
+          "params": [
+            {
+              "name": "a",
+              "type": "long"
+            },
+            {
+              "name": "b",
+              "type": "long"
+            }
+          ],
+          "returns": "long"
+        },
+        "signatures": {
+          "python": "gcd(a: int, b: int) -> int",
+          "javascript": "gcd(a: number, b: number) -> number",
+          "typescript": "gcd(a: number, b: number) -> number",
+          "java": "gcd(a: long, b: long) -> long",
+          "cpp": "gcd(a: long long, b: long long) -> long long"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def gcd(self, a: int, b: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function gcd(a, b) {\n  // TODO: implement\n}",
+          "typescript": "function gcd(a: number, b: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public long gcd(long a, long b) {\n        // TODO: implement\n        return 0L;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long gcd(long long a, long long b) {\n        // TODO: implement\n        return 0LL;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "12 18",
+            "expectedOutput": "6",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "7 0",
+            "expectedOutput": "7",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-373",
+      "order": 34,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the least common multiple (LCM) of two positive integers a and b.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "4 6",
+            "output": "12",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "5 7",
+            "output": "35",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= a, b <= 10^9",
+          "The result fits in a signed 64-bit integer."
+        ],
+        "complexity": {
+          "time": "O(log(min(a,b)))",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Use LCM(a,b) = (a / GCD(a,b)) * b.",
+          "Divide before multiplying to reduce overflow risk."
+        ],
+        "topics": [
+          "math",
+          "lcm",
+          "gcd"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "lcm",
+          "params": [
+            {
+              "name": "a",
+              "type": "long"
+            },
+            {
+              "name": "b",
+              "type": "long"
+            }
+          ],
+          "returns": "long"
+        },
+        "signatures": {
+          "python": "lcm(a: int, b: int) -> int",
+          "javascript": "lcm(a: number, b: number) -> number",
+          "typescript": "lcm(a: number, b: number) -> number",
+          "java": "lcm(a: long, b: long) -> long",
+          "cpp": "lcm(a: long long, b: long long) -> long long"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def lcm(self, a: int, b: int) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function lcm(a, b) {\n  // TODO: implement\n}",
+          "typescript": "function lcm(a: number, b: number): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public long lcm(long a, long b) {\n        // TODO: implement\n        return 0L;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long lcm(long long a, long long b) {\n        // TODO: implement\n        return 0LL;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "4 6",
+            "expectedOutput": "12",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "5 7",
+            "expectedOutput": "35",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-370",
+      "order": 35,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return all positive divisors of n in strictly increasing order.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "12",
+            "output": "1 2 3 4 6 12",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "1",
+            "output": "1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= n <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(sqrt(n) + k log k)",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Scan d only while d * d <= n.",
+          "Collect the paired divisor n / d separately, then append pairs in sorted order."
+        ],
+        "topics": [
+          "math",
+          "divisors"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "divisors",
+          "params": [
+            {
+              "name": "n",
+              "type": "int"
+            }
+          ],
+          "returns": "int[]"
+        },
+        "signatures": {
+          "python": "divisors(n: int) -> list[int]",
+          "javascript": "divisors(n: number) -> number[]",
+          "typescript": "divisors(n: number) -> number[]",
+          "java": "divisors(n: int) -> int[]",
+          "cpp": "divisors(n: int) -> vector<int>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def divisors(self, n: int) -> list[int]:\n        # TODO: implement\n        pass",
+          "javascript": "function divisors(n) {\n  // TODO: implement\n}",
+          "typescript": "function divisors(n: number): number[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int[] divisors(int n) {\n        // TODO: implement\n        return new int[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> divisors(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "12",
+            "expectedOutput": "1 2 3 4 6 12",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "1",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-343",
+      "order": 36,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the sum of all elements in the integer array nums. An empty array has sum 0.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "5 1 2 3 4 5",
+            "output": "15",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "0",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Initialize a running total to zero.",
+          "Use a 64-bit accumulator because the sum may exceed 32-bit range."
+        ],
+        "topics": [
+          "arrays",
+          "iteration"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "sumArray",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "long"
+        },
+        "signatures": {
+          "python": "sumArray(nums: list[int]) -> int",
+          "javascript": "sumArray(nums: number[]) -> number",
+          "typescript": "sumArray(nums: number[]) -> number",
+          "java": "sumArray(nums: int[]) -> long",
+          "cpp": "sumArray(nums: vector<int>) -> long long"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def sumArray(self, nums: list[int]) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function sumArray(nums) {\n  // TODO: implement\n}",
+          "typescript": "function sumArray(nums: number[]): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public long sumArray(int[] nums) {\n        // TODO: implement\n        return 0L;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long sumArray(vector<int> nums) {\n        // TODO: implement\n        return 0LL;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "5 1 2 3 4 5",
+            "expectedOutput": "15",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "0",
+            "expectedOutput": "0",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-341",
+      "order": 37,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the number of odd values in nums.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "5 1 2 3 4 5",
+            "output": "3",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "4 2 4 6 8",
+            "output": "0",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "A value is odd when its remainder modulo 2 is non-zero.",
+          "This condition also works for negative odd integers."
+        ],
+        "topics": [
+          "arrays",
+          "counting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "countOdd",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "countOdd(nums: list[int]) -> int",
+          "javascript": "countOdd(nums: number[]) -> number",
+          "typescript": "countOdd(nums: number[]) -> number",
+          "java": "countOdd(nums: int[]) -> int",
+          "cpp": "countOdd(nums: vector<int>) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def countOdd(self, nums: list[int]) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function countOdd(nums) {\n  // TODO: implement\n}",
+          "typescript": "function countOdd(nums: number[]): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int countOdd(int[] nums) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countOdd(vector<int> nums) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "5 1 2 3 4 5",
+            "expectedOutput": "3",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "4 2 4 6 8",
+            "expectedOutput": "0",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-340",
+      "order": 38,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if nums is sorted in non-decreasing order; otherwise return false. An empty or single-element array is sorted.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "5 1 2 2 4 9",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "3 1 4 2",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Compare each element with its predecessor.",
+          "A decrease at any position makes the array unsorted."
+        ],
+        "topics": [
+          "arrays",
+          "linear scan"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isSorted",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isSorted(nums: list[int]) -> bool",
+          "javascript": "isSorted(nums: number[]) -> boolean",
+          "typescript": "isSorted(nums: number[]) -> boolean",
+          "java": "isSorted(nums: int[]) -> boolean",
+          "cpp": "isSorted(nums: vector<int>) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isSorted(self, nums: list[int]) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isSorted(nums) {\n  // TODO: implement\n}",
+          "typescript": "function isSorted(nums: number[]): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isSorted(int[] nums) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isSorted(vector<int> nums) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "5 1 2 2 4 9",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "3 1 4 2",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-342",
+      "order": 39,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Reverse nums in place and return the resulting array.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "5 1 2 3 4 5",
+            "output": "5 4 3 2 1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "0",
+            "output": "",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1) extra space"
+        },
+        "hints": [
+          "Use two pointers at the beginning and end.",
+          "Swap their values and move both pointers inward."
+        ],
+        "topics": [
+          "arrays",
+          "two pointers"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "reverseArray",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "int[]"
+        },
+        "signatures": {
+          "python": "reverseArray(nums: list[int]) -> list[int]",
+          "javascript": "reverseArray(nums: number[]) -> number[]",
+          "typescript": "reverseArray(nums: number[]) -> number[]",
+          "java": "reverseArray(nums: int[]) -> int[]",
+          "cpp": "reverseArray(nums: vector<int>) -> vector<int>"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def reverseArray(self, nums: list[int]) -> list[int]:\n        # TODO: implement\n        pass",
+          "javascript": "function reverseArray(nums) {\n  // TODO: implement\n}",
+          "typescript": "function reverseArray(nums: number[]): number[] {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int[] reverseArray(int[] nums) {\n        // TODO: implement\n        return new int[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> reverseArray(vector<int> nums) {\n        // TODO: implement\n        return {};\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "5 1 2 3 4 5",
+            "expectedOutput": "5 4 3 2 1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "0",
+            "expectedOutput": "",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-344",
+      "order": 40,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the value with the highest frequency in nums. If multiple values share the highest frequency, return the smallest value among them. The array is non-empty.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "6 1 2 2 3 3 3",
+            "output": "3",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "4 5 5 2 2",
+            "output": "2",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n) expected",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Count each value with a hash map.",
+          "Compare frequency first, then choose the smaller value on a tie."
+        ],
+        "topics": [
+          "hashing",
+          "frequency counting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "highestFrequencyElement",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "highestFrequencyElement(nums: list[int]) -> int",
+          "javascript": "highestFrequencyElement(nums: number[]) -> number",
+          "typescript": "highestFrequencyElement(nums: number[]) -> number",
+          "java": "highestFrequencyElement(nums: int[]) -> int",
+          "cpp": "highestFrequencyElement(nums: vector<int>) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def highestFrequencyElement(self, nums: list[int]) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function highestFrequencyElement(nums) {\n  // TODO: implement\n}",
+          "typescript": "function highestFrequencyElement(nums: number[]): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int highestFrequencyElement(int[] nums) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int highestFrequencyElement(vector<int> nums) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "6 1 2 2 3 3 3",
+            "expectedOutput": "3",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "4 5 5 2 2",
+            "expectedOutput": "2",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-345",
+      "order": 41,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the value whose frequency is the second-highest distinct frequency in nums. If several values have that frequency, return the smallest value. Return -1 if no second distinct frequency exists.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "6 1 1 2 2 2 3",
+            "output": "1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "3 4 4 5 5",
+            "output": "-1",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n + k log k)",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Build a value-to-frequency map.",
+          "Find the second distinct frequency, not merely the second value in sorted order."
+        ],
+        "topics": [
+          "hashing",
+          "frequency counting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "secondHighestFrequencyElement",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "secondHighestFrequencyElement(nums: list[int]) -> int",
+          "javascript": "secondHighestFrequencyElement(nums: number[]) -> number",
+          "typescript": "secondHighestFrequencyElement(nums: number[]) -> number",
+          "java": "secondHighestFrequencyElement(nums: int[]) -> int",
+          "cpp": "secondHighestFrequencyElement(nums: vector<int>) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def secondHighestFrequencyElement(self, nums: list[int]) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function secondHighestFrequencyElement(nums) {\n  // TODO: implement\n}",
+          "typescript": "function secondHighestFrequencyElement(nums: number[]): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int secondHighestFrequencyElement(int[] nums) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int secondHighestFrequencyElement(vector<int> nums) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "6 1 1 2 2 2 3",
+            "expectedOutput": "1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "3 4 4 5 5",
+            "expectedOutput": "-1",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-346",
+      "order": 42,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the sum of the maximum and minimum frequencies among the distinct values in nums.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "6 1 1 2 2 2 3",
+            "output": "4",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "4 7 7 8 8",
+            "output": "4",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= nums.length <= 10^5",
+          "-10^9 <= nums[i] <= 10^9"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Count the occurrences of each distinct value.",
+          "Track the smallest and largest counts."
+        ],
+        "topics": [
+          "hashing",
+          "frequency counting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "sumOfMinAndMaxFrequency",
+          "params": [
+            {
+              "name": "nums",
+              "type": "int[]"
+            }
+          ],
+          "returns": "int"
+        },
+        "signatures": {
+          "python": "sumOfMinAndMaxFrequency(nums: list[int]) -> int",
+          "javascript": "sumOfMinAndMaxFrequency(nums: number[]) -> number",
+          "typescript": "sumOfMinAndMaxFrequency(nums: number[]) -> number",
+          "java": "sumOfMinAndMaxFrequency(nums: int[]) -> int",
+          "cpp": "sumOfMinAndMaxFrequency(nums: vector<int>) -> int"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def sumOfMinAndMaxFrequency(self, nums: list[int]) -> int:\n        # TODO: implement\n        pass",
+          "javascript": "function sumOfMinAndMaxFrequency(nums) {\n  // TODO: implement\n}",
+          "typescript": "function sumOfMinAndMaxFrequency(nums: number[]): number {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public int sumOfMinAndMaxFrequency(int[] nums) {\n        // TODO: implement\n        return 0;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int sumOfMinAndMaxFrequency(vector<int> nums) {\n        // TODO: implement\n        return 0;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "6 1 1 2 2 2 3",
+            "expectedOutput": "4",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "4 7 7 8 8",
+            "expectedOutput": "4",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-397",
+      "order": 43,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return a new string containing the characters of s in reverse order. Preserve spaces and punctuation.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "hello",
+            "output": "olleh",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "world",
+            "output": "dlrow",
+            "explanation": "The characters are returned in reverse order."
+          }
+        ],
+        "constraints": [
+          "0 <= s.length <= 10^5"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(n)"
+        },
+        "hints": [
+          "Use two pointers or build the result from the end.",
+          "Do not trim or discard whitespace."
+        ],
+        "topics": [
+          "strings",
+          "two pointers"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "reverseString",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            }
+          ],
+          "returns": "string"
+        },
+        "signatures": {
+          "python": "reverseString(s: str) -> str",
+          "javascript": "reverseString(s: string) -> string",
+          "typescript": "reverseString(s: string) -> string",
+          "java": "reverseString(s: String) -> String",
+          "cpp": "reverseString(s: string) -> string"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def reverseString(self, s: str) -> str:\n        # TODO: implement\n        pass",
+          "javascript": "function reverseString(s) {\n  // TODO: implement\n}",
+          "typescript": "function reverseString(s: string): string {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String reverseString(String s) {\n        // TODO: implement\n        return \"\";\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string reverseString(string s) {\n        // TODO: implement\n        return \"\";\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "hello",
+            "expectedOutput": "olleh",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "world",
+            "expectedOutput": "dlrow",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-396",
+      "order": 44,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if s is a palindrome when compared exactly as given (case-sensitive, including spaces); otherwise return false.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "racecar",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "Racecar",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "abba",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= s.length <= 10^5"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1)"
+        },
+        "hints": [
+          "Compare characters from both ends.",
+          "Stop as soon as a pair differs."
+        ],
+        "topics": [
+          "strings",
+          "palindrome"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isPalindromeString",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isPalindromeString(s: str) -> bool",
+          "javascript": "isPalindromeString(s: string) -> boolean",
+          "typescript": "isPalindromeString(s: string) -> boolean",
+          "java": "isPalindromeString(s: String) -> boolean",
+          "cpp": "isPalindromeString(s: string) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isPalindromeString(self, s: str) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isPalindromeString(s) {\n  // TODO: implement\n}",
+          "typescript": "function isPalindromeString(s: string): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isPalindromeString(String s) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPalindromeString(string s) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "racecar",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "Racecar",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-394",
+      "order": 45,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Given a string of decimal digits, return the largest prefix that represents an odd integer. Remove trailing even digits until the final digit is odd. Return an empty string if no odd digit exists.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "35427",
+            "output": "35427",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "4206",
+            "output": "",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "1234",
+            "output": "123",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= num.length <= 10^5",
+          "num contains only characters '0' through '9'."
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1) auxiliary"
+        },
+        "hints": [
+          "An integer is odd exactly when its final digit is odd.",
+          "Scan from the right and return the prefix ending at the first odd digit."
+        ],
+        "topics": [
+          "strings",
+          "greedy"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "largestOddNumber",
+          "params": [
+            {
+              "name": "num",
+              "type": "string"
+            }
+          ],
+          "returns": "string"
+        },
+        "signatures": {
+          "python": "largestOddNumber(num: str) -> str",
+          "javascript": "largestOddNumber(num: string) -> string",
+          "typescript": "largestOddNumber(num: string) -> string",
+          "java": "largestOddNumber(num: String) -> String",
+          "cpp": "largestOddNumber(num: string) -> string"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def largestOddNumber(self, num: str) -> str:\n        # TODO: implement\n        pass",
+          "javascript": "function largestOddNumber(num) {\n  // TODO: implement\n}",
+          "typescript": "function largestOddNumber(num: string): string {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String largestOddNumber(String num) {\n        // TODO: implement\n        return \"\";\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string largestOddNumber(string num) {\n        // TODO: implement\n        return \"\";\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "35427",
+            "expectedOutput": "35427",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "4206",
+            "expectedOutput": "",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-395",
+      "order": 46,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return the longest common prefix shared by every string in strs. Return an empty string when the array is empty or no non-empty prefix is shared. The input array is provided as a count followed by that many strings.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "3 flower flow flight",
+            "output": "fl",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "2 dog racecar",
+            "output": "",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "0",
+            "output": "",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "0 <= strs.length <= 200",
+          "0 <= strs[i].length <= 200",
+          "strs[i] contains lowercase English letters."
+        ],
+        "complexity": {
+          "time": "O(total characters compared)",
+          "space": "O(1) auxiliary, excluding result"
+        },
+        "hints": [
+          "Use the first string as a candidate prefix.",
+          "Shorten it until every other string starts with it."
+        ],
+        "topics": [
+          "strings",
+          "prefix"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "longestCommonPrefix",
+          "params": [
+            {
+              "name": "strs",
+              "type": "string[]"
+            }
+          ],
+          "returns": "string"
+        },
+        "signatures": {
+          "python": "longestCommonPrefix(strs: list[str]) -> str",
+          "javascript": "longestCommonPrefix(strs: string[]) -> string",
+          "typescript": "longestCommonPrefix(strs: string[]) -> string",
+          "java": "longestCommonPrefix(strs: String[]) -> String",
+          "cpp": "longestCommonPrefix(strs: vector<string>) -> string"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def longestCommonPrefix(self, strs: list[str]) -> str:\n        # TODO: implement\n        pass",
+          "javascript": "function longestCommonPrefix(strs) {\n  // TODO: implement\n}",
+          "typescript": "function longestCommonPrefix(strs: string[]): string {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String longestCommonPrefix(String[] strs) {\n        // TODO: implement\n        return \"\";\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string longestCommonPrefix(vector<string> strs) {\n        // TODO: implement\n        return \"\";\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "3 flower flow flight",
+            "expectedOutput": "fl",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "2 dog racecar",
+            "expectedOutput": "",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-393",
+      "order": 47,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if strings s and t are isomorphic: characters in s can be consistently mapped one-to-one to characters in t, preserving positions. The two input strings are provided as separate tokens.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "egg add",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "foo bar",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "ab aa",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= s.length, t.length <= 5 * 10^4",
+          "s.length == t.length"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Maintain mappings in both directions.",
+          "A source character and target character must each map to only one partner."
+        ],
+        "topics": [
+          "strings",
+          "hashing",
+          "bijection"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isIsomorphic",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            },
+            {
+              "name": "t",
+              "type": "string"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isIsomorphic(s: str, t: str) -> bool",
+          "javascript": "isIsomorphic(s: string, t: string) -> boolean",
+          "typescript": "isIsomorphic(s: string, t: string) -> boolean",
+          "java": "isIsomorphic(s: String, t: String) -> boolean",
+          "cpp": "isIsomorphic(s: string, t: string) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isIsomorphic(self, s: str, t: str) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isIsomorphic(s, t) {\n  // TODO: implement\n}",
+          "typescript": "function isIsomorphic(s: string, t: string): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isIsomorphic(String s, String t) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isIsomorphic(string s, string t) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "egg add",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "foo bar",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-398",
+      "order": 48,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if goal can be obtained by rotating s any number of positions (including zero). A rotation moves a prefix of s to its end. The two input strings are provided as separate tokens.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "abcde cdeab",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "abcde abced",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= s.length, goal.length <= 10^5",
+          "s.length == goal.length"
+        ],
+        "complexity": {
+          "time": "O(n) expected",
+          "space": "O(n)"
+        },
+        "hints": [
+          "Rotations preserve string length.",
+          "If goal is a rotation, it must occur in s concatenated with itself."
+        ],
+        "topics": [
+          "strings",
+          "string matching"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "rotateString",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            },
+            {
+              "name": "goal",
+              "type": "string"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "rotateString(s: str, goal: str) -> bool",
+          "javascript": "rotateString(s: string, goal: string) -> boolean",
+          "typescript": "rotateString(s: string, goal: string) -> boolean",
+          "java": "rotateString(s: String, goal: String) -> boolean",
+          "cpp": "rotateString(s: string, goal: string) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def rotateString(self, s: str, goal: str) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function rotateString(s, goal) {\n  // TODO: implement\n}",
+          "typescript": "function rotateString(s: string, goal: string): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean rotateString(String s, String goal) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool rotateString(string s, string goal) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "abcde cdeab",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "abcde abced",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-400",
+      "order": 49,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Return true if s and t contain exactly the same characters with the same multiplicities, regardless of order. The two input strings are provided as separate tokens.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "anagram nagaram",
+            "output": "true",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "rat car",
+            "output": "false",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= s.length, t.length <= 5 * 10^4",
+          "s and t contain lowercase English letters.",
+          "s.length == t.length"
+        ],
+        "complexity": {
+          "time": "O(n)",
+          "space": "O(1) for a fixed alphabet"
+        },
+        "hints": [
+          "If lengths differ, the strings cannot be anagrams.",
+          "Count each character or sort both strings."
+        ],
+        "topics": [
+          "strings",
+          "hashing",
+          "frequency counting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "isAnagram",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            },
+            {
+              "name": "t",
+              "type": "string"
+            }
+          ],
+          "returns": "bool"
+        },
+        "signatures": {
+          "python": "isAnagram(s: str, t: str) -> bool",
+          "javascript": "isAnagram(s: string, t: string) -> boolean",
+          "typescript": "isAnagram(s: string, t: string) -> boolean",
+          "java": "isAnagram(s: String, t: String) -> boolean",
+          "cpp": "isAnagram(s: string, t: string) -> bool"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def isAnagram(self, s: str, t: str) -> bool:\n        # TODO: implement\n        pass",
+          "javascript": "function isAnagram(s, t) {\n  // TODO: implement\n}",
+          "typescript": "function isAnagram(s: string, t: string): boolean {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public boolean isAnagram(String s, String t) {\n        // TODO: implement\n        return false;\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isAnagram(string s, string t) {\n        // TODO: implement\n        return false;\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "anagram nagaram",
+            "expectedOutput": "true",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "rat car",
+            "expectedOutput": "false",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2z-399",
+      "order": 50,
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": "",
+          "verification": "unverified",
+          "checkedOn": null,
+          "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
+        },
+        "sourceMatch": "unknown",
+        "executionMode": "function",
+        "statement": "Rearrange the characters of s so that characters appear in descending order of frequency. When frequencies tie, order those characters by ascending character code. Return the rearranged string.",
+        "inputFormat": "Arguments are supplied in the order shown by the function signature; arrays are encoded as a length followed by their elements, and strings are supplied as tokens.",
+        "outputFormat": "Return the value specified by the function signature.",
+        "examples": [
+          {
+            "input": "tree",
+            "output": "eert",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          },
+          {
+            "input": "cccaaa",
+            "output": "aaaccc",
+            "explanation": "The result follows directly from the stated rule and the supplied input."
+          }
+        ],
+        "constraints": [
+          "1 <= s.length <= 5 * 10^5",
+          "s contains printable ASCII characters."
+        ],
+        "complexity": {
+          "time": "O(n + k log k)",
+          "space": "O(k)"
+        },
+        "hints": [
+          "Count each character.",
+          "Sort distinct characters by descending frequency, then ascending character code."
+        ],
+        "topics": [
+          "strings",
+          "hashing",
+          "sorting"
+        ],
+        "signature": {
+          "kind": "function",
+          "name": "frequencySort",
+          "params": [
+            {
+              "name": "s",
+              "type": "string"
+            }
+          ],
+          "returns": "string"
+        },
+        "signatures": {
+          "python": "frequencySort(s: str) -> str",
+          "javascript": "frequencySort(s: string) -> string",
+          "typescript": "frequencySort(s: string) -> string",
+          "java": "frequencySort(s: String) -> String",
+          "cpp": "frequencySort(s: string) -> string"
+        },
+        "starterCode": {
+          "python": "class Solution:\n    def frequencySort(self, s: str) -> str:\n        # TODO: implement\n        pass",
+          "javascript": "function frequencySort(s) {\n  // TODO: implement\n}",
+          "typescript": "function frequencySort(s: string): string {\n  // TODO: implement\n}",
+          "java": "class Solution {\n    public String frequencySort(String s) {\n        // TODO: implement\n        return \"\";\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string frequencySort(string s) {\n        // TODO: implement\n        return \"\";\n    }\n};"
+        },
+        "comparator": "exact",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "tree",
+            "expectedOutput": "eert",
+            "origin": "independent",
+            "validatedBy": "manual"
+          },
+          {
+            "id": "sample-2",
+            "input": "cccaaa",
+            "expectedOutput": "aaaccc",
+            "origin": "independent",
+            "validatedBy": "manual"
+          }
+        ]
+      }
+    }
+  ]
+}
