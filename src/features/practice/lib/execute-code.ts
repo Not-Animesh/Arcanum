@@ -2,10 +2,36 @@
 import type { ProgrammingLanguage } from "../components/workspace/code-editor";
 import type { ExecutionResult } from "../components/workspace/workspace-console";
 
+export interface FunctionExecutionConfig {
+    mode: "function";
+    entryPoint: string;
+    inputParser: "tokens";
+    outputSerializer: "newline-joined-lines";
+    params: {
+        name: string;
+        type: string;
+    }[];
+    drivers: Partial<
+        Record<
+            ProgrammingLanguage,
+            | {
+                kind: "function";
+                functionName: string;
+            }
+            | {
+                kind: "class-method";
+                className: string;
+                methodName: string;
+            }
+        >
+    >;
+}
+
 export async function executeCode(
     code: string,
     language: ProgrammingLanguage,
-    stdin = ""
+    stdin = "",
+    execution?: FunctionExecutionConfig,
 ): Promise<ExecutionResult> {
     try {
         const response = await fetch("/api/code/execute", {
@@ -17,6 +43,7 @@ export async function executeCode(
                 code,
                 language,
                 stdin,
+                execution,
             }),
         });
 

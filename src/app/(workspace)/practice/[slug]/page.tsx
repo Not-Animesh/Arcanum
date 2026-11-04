@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 
 import { CodingWorkspace } from "@/features/practice/components/workspace/coding-workspace";
+import type { FunctionExecutionConfig } from "@/features/practice/lib/execute-code";
 import {
     getPublicProblemBySlug,
     getWorkspaceNeighbours,
@@ -20,7 +21,6 @@ interface PracticeProblemPageProps {
 function toDifficulty(
     value: string,
 ): "Easy" | "Medium" | "Hard" | undefined {
-    // Unverified difficulty is left undefined instead of defaulting to "Easy".
     return value === "Easy" || value === "Medium" || value === "Hard"
         ? value
         : undefined;
@@ -77,8 +77,47 @@ async function PracticeProblemContent({
         expectedOutput: sample.expectedOutput,
     }));
 
-    // Only plain, public fields are passed to the client component.
-    // Private hidden tests and reference solutions remain server-side.
+    // Build the execution configuration from the actual sheet schema.
+    // FunctionSpec and ClassSpec are handled separately.
+    const signature = content.signature;
+
+    const executionConfig: FunctionExecutionConfig | undefined =
+        content.executionMode === "function" &&
+            signature?.kind === "function"
+            ? {
+                mode: "function",
+                entryPoint: signature.name,
+                inputParser: "tokens",
+                outputSerializer: "newline-joined-lines",
+                params: signature.params,
+                drivers: {
+                    python: {
+                        kind: "class-method",
+                        className: "Solution",
+                        methodName: signature.name,
+                    },
+                    javascript: {
+                        kind: "function",
+                        functionName: signature.name,
+                    },
+                    typescript: {
+                        kind: "function",
+                        functionName: signature.name,
+                    },
+                    java: {
+                        kind: "class-method",
+                        className: "Solution",
+                        methodName: signature.name,
+                    },
+                    cpp: {
+                        kind: "class-method",
+                        className: "Solution",
+                        methodName: signature.name,
+                    },
+                },
+            }
+            : undefined;
+
     return (
         <CodingWorkspace
             key={problem.id}
@@ -104,8 +143,13 @@ async function PracticeProblemContent({
             }}
             starterCode={content.starterCode}
             testCases={testCases}
-            previousHref={previous ? `/practice/${previous.slug}` : undefined}
-            nextHref={next ? `/practice/${next.slug}` : undefined}
+            executionConfig={executionConfig}
+            previousHref={
+                previous ? `/practice/${previous.slug}` : undefined
+            }
+            nextHref={
+                next ? `/practice/${next.slug}` : undefined
+            }
             originalUrl={problem.url}
             articleUrl={problem.article}
             videoUrl={problem.video}

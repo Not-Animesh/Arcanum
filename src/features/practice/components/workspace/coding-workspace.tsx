@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -11,7 +12,11 @@ import {
     Send,
 } from "lucide-react";
 
-import { executeCode } from "../../lib/execute-code";
+import {
+    executeCode,
+    type FunctionExecutionConfig,
+} from "../../lib/execute-code";
+
 import { WorkspaceHeader } from "./workspace-header";
 import {
     ProblemDescription,
@@ -75,6 +80,8 @@ interface CodingWorkspaceProps {
     starterCode?: LanguageStarterCode;
 
     testCases?: WorkspaceTestCase[];
+
+    executionConfig?: FunctionExecutionConfig;
 }
 
 const LANGUAGE_LABELS: Record<ProgrammingLanguage, string> = {
@@ -120,6 +127,7 @@ export function CodingWorkspace({
     initialCode,
     starterCode,
     testCases = [],
+    executionConfig,
 }: CodingWorkspaceProps) {
     const router = useRouter();
     const editorRef = React.useRef<CodeEditorHandle>(null);
@@ -163,7 +171,12 @@ export function CodingWorkspace({
 
         try {
             if (testCases.length === 0) {
-                const execution = await executeCode(code, language, "");
+                const execution = await executeCode(
+                    code,
+                    language,
+                    "",
+                    executionConfig,
+                );
 
                 setResult(execution);
 
@@ -187,12 +200,14 @@ export function CodingWorkspace({
 
             const completedResults: TestCaseResult[] = [];
 
+            // Execute test cases sequentially.
             for (const testCase of testCases) {
                 try {
                     const execution = await executeCode(
                         code,
                         language,
                         testCase.input,
+                        executionConfig,
                     );
 
                     let caseResult: TestCaseResult;
@@ -328,8 +343,7 @@ export function CodingWorkspace({
         setActiveTab("submissions");
 
         try {
-            // Submission judging is not connected yet.
-            // Do not report a false Accepted/Wrong Answer verdict.
+            // Server-side submission judging is not connected yet.
             addActivity({
                 id: crypto.randomUUID(),
                 type: "submit",
@@ -376,6 +390,7 @@ export function CodingWorkspace({
 
             const modKey = event.ctrlKey || event.metaKey;
 
+            // Submit: Ctrl + Shift + Enter
             if (modKey && event.shiftKey && event.key === "Enter") {
                 event.preventDefault();
                 event.stopPropagation();
@@ -383,6 +398,7 @@ export function CodingWorkspace({
                 return;
             }
 
+            // Run: Ctrl + Enter
             if (modKey && !event.shiftKey && event.key === "Enter") {
                 event.preventDefault();
                 event.stopPropagation();
@@ -390,6 +406,7 @@ export function CodingWorkspace({
                 return;
             }
 
+            // Reset: Ctrl + Shift + R
             if (
                 modKey &&
                 event.shiftKey &&
@@ -401,6 +418,7 @@ export function CodingWorkspace({
                 return;
             }
 
+            // Shortcuts dialog: Ctrl + Shift + /
             if (modKey && event.shiftKey && event.key === "/") {
                 event.preventDefault();
                 event.stopPropagation();
@@ -411,6 +429,7 @@ export function CodingWorkspace({
                 return;
             }
 
+            // Previous problem: Alt + Left
             if (event.altKey && event.key === "ArrowLeft" && previousHref) {
                 event.preventDefault();
                 event.stopPropagation();
@@ -418,6 +437,7 @@ export function CodingWorkspace({
                 return;
             }
 
+            // Next problem: Alt + Right
             if (event.altKey && event.key === "ArrowRight" && nextHref) {
                 event.preventDefault();
                 event.stopPropagation();
@@ -471,8 +491,8 @@ export function CodingWorkspace({
                                     aria-selected={selected}
                                     onClick={() => setActiveTab(tab.id)}
                                     className={`relative inline-flex h-full shrink-0 items-center gap-2 border-b-2 px-3 text-xs font-medium transition-colors ${selected
-                                        ? "border-primary text-primary"
-                                        : "border-transparent text-muted-foreground hover:text-foreground"
+                                            ? "border-primary text-primary"
+                                            : "border-transparent text-muted-foreground hover:text-foreground"
                                         }`}
                                 >
                                     <Icon className="size-4" />
@@ -603,7 +623,6 @@ export function CodingWorkspace({
                     </div>
                 </section>
 
-                {/* RIGHT: Editor and restored execution console */}
                 {/* RIGHT: Editor and execution console */}
                 <section className="flex min-h-0 min-w-0 flex-col gap-3 overflow-hidden">
                     {/* Code Editor */}
