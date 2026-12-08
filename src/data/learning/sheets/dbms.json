@@ -1,0 +1,1312 @@
+{
+  "meta": {
+    "id": "dbms",
+    "schemaVersion": 1,
+    "title": "Database Management Systems",
+    "subject": "dbms",
+    "description": "A structured collection of DBMS theory and practical SQL exercises for learning database concepts, relational modelling, and SQL.",
+    "generated": "2026-12-09",
+    "status": "active",
+    "questionCount": 6,
+    "moduleCount": 1,
+    "topicCount": 3,
+    "questionTypes": ["coding", "mcq"],
+    "supportedLanguages": ["sql"],
+    "defaultLanguage": "sql",
+    "sql": {
+      "dialect": "mysql",
+      "version": "8.0",
+      "executionMode": "isolated-database",
+      "allowMultipleStatements": true,
+      "resetDatabaseBeforeEachTest": true,
+      "allowDdl": true,
+      "allowDml": true,
+      "allowDql": true,
+      "allowDcl": false,
+      "allowTcl": false,
+      "defaultCharacterSet": "utf8mb4",
+      "defaultCollation": "utf8mb4_unicode_ci"
+    },
+    "modules": ["dbms-m1"],
+    "source": {
+      "type": "independent",
+      "note": "Original Arcanum-authored learning questions based on the Unit 1 topics supplied for this subject."
+    }
+  },
+  "modules": [
+    {
+      "id": "dbms-m1",
+      "order": 1,
+      "title": "Introduction to Databases & Architecture",
+      "description": "Learn the foundations of database management systems, database architecture, data independence, relational structures, and integrity constraints.",
+      "duration": "105 min",
+      "topicIds": ["dbms-1-1", "dbms-1-2", "dbms-1-3"],
+      "questionIds": [
+        "dbms-101",
+        "dbms-102",
+        "dbms-103",
+        "dbms-104",
+        "dbms-105",
+        "dbms-106"
+      ],
+      "questionCount": 6,
+      "codingQuestionCount": 3,
+      "conceptualQuestionCount": 3
+    }
+  ],
+  "topics": [
+    {
+      "id": "dbms-1-1",
+      "moduleId": "dbms-m1",
+      "order": 1,
+      "title": "File Systems vs DBMS",
+      "duration": "30 min",
+      "description": "Understand traditional file-based storage, database management systems, data redundancy, data consistency, centralized control, and the advantages of using a DBMS.",
+      "questionIds": ["dbms-101", "dbms-104"]
+    },
+    {
+      "id": "dbms-1-2",
+      "moduleId": "dbms-m1",
+      "order": 2,
+      "title": "Three-Schema Architecture & Data Independence",
+      "duration": "35 min",
+      "description": "Understand the external, conceptual, and internal levels of database architecture, along with logical and physical data independence.",
+      "questionIds": ["dbms-102", "dbms-105"]
+    },
+    {
+      "id": "dbms-1-3",
+      "moduleId": "dbms-m1",
+      "order": 3,
+      "title": "Relational Model & Integrity Constraints",
+      "duration": "40 min",
+      "description": "Understand relations, tuples, attributes, primary keys, foreign keys, entity integrity, referential integrity, and relational database operations.",
+      "questionIds": ["dbms-103", "dbms-106"]
+    }
+  ],
+  "problems": [
+    {
+      "id": "dbms-101",
+      "order": 1,
+      "title": "Create and Retrieve Student Records",
+      "slug": "create-student-records",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-1",
+      "topicTitle": "File Systems vs DBMS",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "10 min",
+      "tags": [
+        "sql",
+        "ddl",
+        "dml",
+        "dql",
+        "create-table",
+        "primary-key",
+        "unique-constraint",
+        "select"
+      ],
+      "learningObjectives": [
+        "Understand how a DBMS stores structured records in relational tables.",
+        "Create a table using SQL.",
+        "Define a primary key.",
+        "Apply a UNIQUE constraint to a column.",
+        "Insert multiple records into a table.",
+        "Retrieve records using SELECT and ORDER BY."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored SQL exercise."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "sql-script",
+        "dialect": "mysql",
+        "dialectVersion": "8.0",
+        "statement": "Create a table named Students to store student information. The table must contain student_id, name, age, and email columns. Make student_id the primary key, make name mandatory, and ensure that no two students can have the same email address. Insert the three supplied student records and retrieve all records in ascending order of student_id.",
+        "problemDescription": "A college wants to maintain student information in a centralized database instead of storing student details in separate files. Create a relational table and use SQL constraints to maintain the correctness of the stored records.",
+        "inputFormat": "No standard input is provided. The problem contains a fixed database task. Write a complete SQL script containing the required CREATE TABLE, INSERT, and SELECT statements.",
+        "outputFormat": "The final SELECT query must return student_id, name, age, and email in that exact column order, sorted by student_id in ascending order.",
+        "databaseSchema": {
+          "tables": [],
+          "note": "The student table must be created by the submitted SQL script."
+        },
+        "requirements": [
+          {
+            "id": "requirement-1",
+            "description": "Create a table named Students."
+          },
+          {
+            "id": "requirement-2",
+            "description": "Define student_id as INT and PRIMARY KEY."
+          },
+          {
+            "id": "requirement-3",
+            "description": "Define name as VARCHAR(50) and NOT NULL."
+          },
+          {
+            "id": "requirement-4",
+            "description": "Define age as INT."
+          },
+          {
+            "id": "requirement-5",
+            "description": "Define email as VARCHAR(100) and UNIQUE."
+          },
+          {
+            "id": "requirement-6",
+            "description": "Insert all three specified student records."
+          },
+          {
+            "id": "requirement-7",
+            "description": "Retrieve all records using SELECT and sort them by student_id in ascending order."
+          }
+        ],
+        "providedData": {
+          "table": "Students",
+          "columns": ["student_id", "name", "age", "email"],
+          "rows": [
+            [1, "Rahul", 20, "rahul@gmail.com"],
+            [2, "Priya", 21, "priya@gmail.com"],
+            [3, "Aman", 19, "aman@gmail.com"]
+          ]
+        },
+        "examples": [
+          {
+            "description": "After inserting the three records and executing the final SELECT query.",
+            "expectedOutput": [
+              {
+                "student_id": 1,
+                "name": "Rahul",
+                "age": 20,
+                "email": "rahul@gmail.com"
+              },
+              {
+                "student_id": 2,
+                "name": "Priya",
+                "age": 21,
+                "email": "priya@gmail.com"
+              },
+              {
+                "student_id": 3,
+                "name": "Aman",
+                "age": 19,
+                "email": "aman@gmail.com"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          "Use MySQL 8.0 compatible SQL.",
+          "The table name must be Students.",
+          "The student_id column must be the primary key.",
+          "The name column must not accept NULL values.",
+          "The email column must enforce uniqueness.",
+          "Insert exactly the three supplied records.",
+          "The final result must contain all four requested columns.",
+          "Sort the final result by student_id in ascending order."
+        ],
+        "hints": [
+          "Use CREATE TABLE to define the structure of the Students table.",
+          "Use PRIMARY KEY to uniquely identify every student.",
+          "Use NOT NULL to ensure that every student has a name.",
+          "Use UNIQUE to prevent duplicate email addresses.",
+          "Use INSERT INTO to add the supplied records.",
+          "Use SELECT * or explicitly list the requested columns to retrieve records.",
+          "Use ORDER BY student_id ASC to sort the records."
+        ],
+        "topics": [
+          "database basics",
+          "relational tables",
+          "CREATE TABLE",
+          "primary key",
+          "unique constraint",
+          "INSERT",
+          "SELECT",
+          "ORDER BY"
+        ],
+        "complexity": {
+          "time": "Database-dependent. Inserting three rows and retrieving them is a small fixed workload.",
+          "space": "O(3) stored records, excluding database storage overhead."
+        },
+        "signature": {
+          "kind": "sql-script",
+          "name": "student-record-creation",
+          "returns": "result-set"
+        },
+        "signatures": {
+          "sql": "CREATE TABLE + INSERT INTO + SELECT"
+        },
+        "execution": {
+          "engine": "mysql",
+          "version": "8.0",
+          "mode": "isolated-database",
+          "inputParser": "sql-script",
+          "outputSerializer": "result-set-json",
+          "allowMultipleStatements": true,
+          "setupSql": [],
+          "entryPoint": "submitted-sql",
+          "validationMode": "database-state-and-result-set",
+          "resultSet": {
+            "required": true,
+            "columnOrder": ["student_id", "name", "age", "email"],
+            "sortBy": [
+              {
+                "column": "student_id",
+                "direction": "ASC"
+              }
+            ],
+            "expectedRows": [
+              [1, "Rahul", 20, "rahul@gmail.com"],
+              [2, "Priya", 21, "priya@gmail.com"],
+              [3, "Aman", 19, "aman@gmail.com"]
+            ]
+          },
+          "schemaAssertions": [
+            {
+              "table": "Students",
+              "column": "student_id",
+              "type": "INT",
+              "primaryKey": true,
+              "nullable": false
+            },
+            {
+              "table": "Students",
+              "column": "name",
+              "type": "VARCHAR(50)",
+              "nullable": false
+            },
+            {
+              "table": "Students",
+              "column": "age",
+              "type": "INT"
+            },
+            {
+              "table": "Students",
+              "column": "email",
+              "type": "VARCHAR(100)",
+              "unique": true
+            }
+          ]
+        },
+        "starterCode": {
+          "sql": "-- Create the Students table\n\n\n-- Insert the three student records\n\n\n-- Retrieve all student records in ascending order of student_id\n"
+        },
+        "comparator": "sql-result-and-schema",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "",
+            "expectedOutput": [
+              [1, "Rahul", 20, "rahul@gmail.com"],
+              [2, "Priya", 21, "priya@gmail.com"],
+              [3, "Aman", 19, "aman@gmail.com"]
+            ],
+            "origin": "independent",
+            "validatedBy": "reference-solution"
+          }
+        ]
+      },
+      "private": {
+        "hiddenTests": [
+          {
+            "id": "hidden-1",
+            "category": "schema",
+            "description": "Verify that the Students table exists and has all required columns.",
+            "assertions": [
+              {
+                "type": "table-exists",
+                "table": "Students"
+              },
+              {
+                "type": "column-exists",
+                "table": "Students",
+                "column": "student_id"
+              },
+              {
+                "type": "column-exists",
+                "table": "Students",
+                "column": "name"
+              },
+              {
+                "type": "column-exists",
+                "table": "Students",
+                "column": "age"
+              },
+              {
+                "type": "column-exists",
+                "table": "Students",
+                "column": "email"
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-2",
+            "category": "integrity",
+            "description": "Verify that student_id is a primary key and email is unique.",
+            "assertions": [
+              {
+                "type": "primary-key",
+                "table": "Students",
+                "columns": ["student_id"]
+              },
+              {
+                "type": "unique-constraint",
+                "table": "Students",
+                "columns": ["email"]
+              },
+              {
+                "type": "not-null",
+                "table": "Students",
+                "column": "name"
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-3",
+            "category": "records",
+            "description": "Verify that all supplied student records were inserted.",
+            "assertions": [
+              {
+                "type": "row-count",
+                "table": "Students",
+                "expected": 3
+              },
+              {
+                "type": "query-result",
+                "query": "SELECT student_id, name, age, email FROM Students ORDER BY student_id ASC",
+                "expectedRows": [
+                  [1, "Rahul", 20, "rahul@gmail.com"],
+                  [2, "Priya", 21, "priya@gmail.com"],
+                  [3, "Aman", 19, "aman@gmail.com"]
+                ]
+              }
+            ],
+            "validated": false
+          }
+        ],
+        "solutions": {
+          "sql": {
+            "code": "CREATE TABLE Students (\n    student_id INT PRIMARY KEY,\n    name VARCHAR(50) NOT NULL,\n    age INT,\n    email VARCHAR(100) UNIQUE\n);\n\nINSERT INTO Students (student_id, name, age, email)\nVALUES\n    (1, 'Rahul', 20, 'rahul@gmail.com'),\n    (2, 'Priya', 21, 'priya@gmail.com'),\n    (3, 'Aman', 19, 'aman@gmail.com');\n\nSELECT student_id, name, age, email\nFROM Students\nORDER BY student_id ASC;",
+            "validated": false
+          }
+        }
+      }
+    },
+    {
+      "id": "dbms-102",
+      "order": 2,
+      "title": "Create a Database View",
+      "slug": "create-database-view",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-2",
+      "topicTitle": "Three-Schema Architecture & Data Independence",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "10 min",
+      "tags": [
+        "sql",
+        "views",
+        "external-schema",
+        "data-abstraction",
+        "create-view",
+        "select"
+      ],
+      "learningObjectives": [
+        "Understand the purpose of database views.",
+        "Create a view using CREATE VIEW.",
+        "Expose only selected columns from a table.",
+        "Retrieve data through a database view.",
+        "Understand how views support data abstraction."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored SQL exercise."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "sql-script",
+        "dialect": "mysql",
+        "dialectVersion": "8.0",
+        "statement": "An organization stores employee information in an Employees table. Create a view named Employee_Public that exposes only employee_id, name, and department. Do not expose salary through the view. Retrieve all records from the newly created view, ordered by employee_id.",
+        "problemDescription": "A database may store sensitive information that should not be visible to every user. Views allow a database to present a selected representation of stored information. In this exercise, create a public view that displays basic employee information without exposing salary.",
+        "inputFormat": "No standard input is provided. The Employees table and its records are created automatically before the submitted SQL script is executed.",
+        "outputFormat": "The submitted SQL script must create Employee_Public and retrieve employee_id, name, and department in ascending order of employee_id.",
+        "databaseSchema": {
+          "tables": [
+            {
+              "name": "Employees",
+              "columns": [
+                {
+                  "name": "employee_id",
+                  "type": "INT",
+                  "primaryKey": true
+                },
+                {
+                  "name": "name",
+                  "type": "VARCHAR(50)",
+                  "nullable": false
+                },
+                {
+                  "name": "department",
+                  "type": "VARCHAR(50)"
+                },
+                {
+                  "name": "salary",
+                  "type": "DECIMAL(10,2)"
+                }
+              ],
+              "rows": [
+                [101, "Aarav", "IT", 50000.0],
+                [102, "Meera", "HR", 45000.0],
+                [103, "Rohan", "Finance", 60000.0],
+                [104, "Sana", "IT", 55000.0]
+              ]
+            }
+          ]
+        },
+        "requirements": [
+          {
+            "id": "requirement-1",
+            "description": "Create a view named Employee_Public."
+          },
+          {
+            "id": "requirement-2",
+            "description": "The view must be based on the Employees table."
+          },
+          {
+            "id": "requirement-3",
+            "description": "The view must expose employee_id, name, and department."
+          },
+          {
+            "id": "requirement-4",
+            "description": "The view must not expose the salary column."
+          },
+          {
+            "id": "requirement-5",
+            "description": "Retrieve all records from Employee_Public."
+          },
+          {
+            "id": "requirement-6",
+            "description": "Sort the result by employee_id in ascending order."
+          }
+        ],
+        "examples": [
+          {
+            "description": "Expected output after creating and querying Employee_Public.",
+            "expectedOutput": [
+              {
+                "employee_id": 101,
+                "name": "Aarav",
+                "department": "IT"
+              },
+              {
+                "employee_id": 102,
+                "name": "Meera",
+                "department": "HR"
+              },
+              {
+                "employee_id": 103,
+                "name": "Rohan",
+                "department": "Finance"
+              },
+              {
+                "employee_id": 104,
+                "name": "Sana",
+                "department": "IT"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          "Use MySQL 8.0 compatible SQL.",
+          "The Employees table is already available.",
+          "Do not create or modify the Employees table.",
+          "The view must be named Employee_Public.",
+          "The view must contain exactly the three requested columns.",
+          "The salary column must not be included in the view.",
+          "The final result must be sorted by employee_id in ascending order."
+        ],
+        "hints": [
+          "A view is a virtual table defined using a SELECT statement.",
+          "Use CREATE VIEW view_name AS SELECT ... to create a view.",
+          "Select only the columns that should be visible.",
+          "Do not include salary in the view definition.",
+          "Use SELECT * FROM Employee_Public to retrieve the view records.",
+          "Use ORDER BY employee_id ASC to sort the output."
+        ],
+        "topics": [
+          "three-schema architecture",
+          "external schema",
+          "data abstraction",
+          "database views",
+          "CREATE VIEW",
+          "SELECT"
+        ],
+        "complexity": {
+          "time": "The cost of querying a view depends on its underlying SELECT statement and database execution plan.",
+          "space": "A regular MySQL view stores its definition rather than a separate copy of the result rows."
+        },
+        "signature": {
+          "kind": "sql-script",
+          "name": "employee-public-view",
+          "returns": "result-set"
+        },
+        "signatures": {
+          "sql": "CREATE VIEW + SELECT"
+        },
+        "execution": {
+          "engine": "mysql",
+          "version": "8.0",
+          "mode": "isolated-database",
+          "inputParser": "sql-script",
+          "outputSerializer": "result-set-json",
+          "allowMultipleStatements": true,
+          "setupSql": [
+            "CREATE TABLE Employees (employee_id INT PRIMARY KEY, name VARCHAR(50) NOT NULL, department VARCHAR(50), salary DECIMAL(10,2));",
+            "INSERT INTO Employees (employee_id, name, department, salary) VALUES (101, 'Aarav', 'IT', 50000.00), (102, 'Meera', 'HR', 45000.00), (103, 'Rohan', 'Finance', 60000.00), (104, 'Sana', 'IT', 55000.00);"
+          ],
+          "entryPoint": "submitted-sql",
+          "validationMode": "database-state-and-result-set",
+          "resultSet": {
+            "required": true,
+            "columnOrder": ["employee_id", "name", "department"],
+            "sortBy": [
+              {
+                "column": "employee_id",
+                "direction": "ASC"
+              }
+            ],
+            "expectedRows": [
+              [101, "Aarav", "IT"],
+              [102, "Meera", "HR"],
+              [103, "Rohan", "Finance"],
+              [104, "Sana", "IT"]
+            ]
+          },
+          "schemaAssertions": [
+            {
+              "type": "view-exists",
+              "view": "Employee_Public"
+            },
+            {
+              "type": "view-columns",
+              "view": "Employee_Public",
+              "expectedColumns": ["employee_id", "name", "department"],
+              "exact": true
+            },
+            {
+              "type": "view-does-not-expose-column",
+              "view": "Employee_Public",
+              "column": "salary"
+            }
+          ]
+        },
+        "starterCode": {
+          "sql": "-- Create a view named Employee_Public\n-- Include only employee_id, name, and department\n\n\n-- Retrieve all records from the view\n-- Sort by employee_id in ascending order\n"
+        },
+        "comparator": "sql-result-and-schema",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "",
+            "expectedOutput": [
+              [101, "Aarav", "IT"],
+              [102, "Meera", "HR"],
+              [103, "Rohan", "Finance"],
+              [104, "Sana", "IT"]
+            ],
+            "origin": "independent",
+            "validatedBy": "reference-solution"
+          }
+        ]
+      },
+      "private": {
+        "hiddenTests": [
+          {
+            "id": "hidden-1",
+            "category": "view-definition",
+            "description": "Verify that the Employee_Public view exists.",
+            "assertions": [
+              {
+                "type": "view-exists",
+                "view": "Employee_Public"
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-2",
+            "category": "data-abstraction",
+            "description": "Verify that the view exposes exactly the permitted columns.",
+            "assertions": [
+              {
+                "type": "view-columns",
+                "view": "Employee_Public",
+                "expectedColumns": ["employee_id", "name", "department"],
+                "exact": true
+              },
+              {
+                "type": "view-does-not-expose-column",
+                "view": "Employee_Public",
+                "column": "salary"
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-3",
+            "category": "records",
+            "description": "Verify that the view returns every supplied employee record.",
+            "assertions": [
+              {
+                "type": "query-result",
+                "query": "SELECT employee_id, name, department FROM Employee_Public ORDER BY employee_id ASC",
+                "expectedRows": [
+                  [101, "Aarav", "IT"],
+                  [102, "Meera", "HR"],
+                  [103, "Rohan", "Finance"],
+                  [104, "Sana", "IT"]
+                ]
+              }
+            ],
+            "validated": false
+          }
+        ],
+        "solutions": {
+          "sql": {
+            "code": "CREATE VIEW Employee_Public AS\nSELECT employee_id, name, department\nFROM Employees;\n\nSELECT employee_id, name, department\nFROM Employee_Public\nORDER BY employee_id ASC;",
+            "validated": false
+          }
+        }
+      }
+    },
+    {
+      "id": "dbms-103",
+      "order": 3,
+      "title": "Create Related Tables with Integrity Constraints",
+      "slug": "related-tables-integrity-constraints",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-3",
+      "topicTitle": "Relational Model & Integrity Constraints",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "15 min",
+      "tags": [
+        "sql",
+        "relational-model",
+        "ddl",
+        "dml",
+        "primary-key",
+        "foreign-key",
+        "referential-integrity",
+        "inner-join"
+      ],
+      "learningObjectives": [
+        "Create multiple related relational tables.",
+        "Understand primary key constraints.",
+        "Understand foreign key constraints.",
+        "Apply referential integrity.",
+        "Insert related records into multiple tables.",
+        "Retrieve related information using INNER JOIN."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored SQL exercise."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "sql-script",
+        "dialect": "mysql",
+        "dialectVersion": "8.0",
+        "statement": "Create two related tables named Departments and Employees. Departments must contain department_id as its primary key and department_name as a mandatory column. Employees must contain employee_id as its primary key, employee_name as a mandatory column, and department_id as a foreign key referencing Departments. Insert the supplied records into both tables and display each employee's name alongside the corresponding department name using an INNER JOIN.",
+        "problemDescription": "A company wants to store departments and employees in separate relational tables. Each employee belongs to a department. Design the two tables using primary and foreign key constraints, insert the supplied records, and retrieve the related information.",
+        "inputFormat": "No standard input is provided. Write a complete SQL script containing table creation, record insertion, and the final JOIN query.",
+        "outputFormat": "Return employee_id, employee_name, and department_name, ordered by employee_id in ascending order.",
+        "databaseSchema": {
+          "tables": [],
+          "note": "Both Departments and Employees tables must be created by the submitted SQL script."
+        },
+        "providedData": {
+          "departments": [
+            [1, "IT"],
+            [2, "HR"],
+            [3, "Finance"]
+          ],
+          "employees": [
+            [101, "Aarav", 1],
+            [102, "Meera", 2],
+            [103, "Rohan", 3],
+            [104, "Sana", 1]
+          ]
+        },
+        "requirements": [
+          {
+            "id": "requirement-1",
+            "description": "Create a Departments table."
+          },
+          {
+            "id": "requirement-2",
+            "description": "Use department_id INT as the primary key."
+          },
+          {
+            "id": "requirement-3",
+            "description": "Use department_name VARCHAR(50) NOT NULL."
+          },
+          {
+            "id": "requirement-4",
+            "description": "Create an Employees table."
+          },
+          {
+            "id": "requirement-5",
+            "description": "Use employee_id INT as the primary key."
+          },
+          {
+            "id": "requirement-6",
+            "description": "Use employee_name VARCHAR(50) NOT NULL."
+          },
+          {
+            "id": "requirement-7",
+            "description": "Define Employees.department_id as a foreign key referencing Departments.department_id."
+          },
+          {
+            "id": "requirement-8",
+            "description": "Insert all supplied department records."
+          },
+          {
+            "id": "requirement-9",
+            "description": "Insert all supplied employee records."
+          },
+          {
+            "id": "requirement-10",
+            "description": "Use INNER JOIN to retrieve employee and department names."
+          },
+          {
+            "id": "requirement-11",
+            "description": "Sort the final result by employee_id in ascending order."
+          }
+        ],
+        "examples": [
+          {
+            "description": "Expected result after inserting all records and executing the INNER JOIN.",
+            "expectedOutput": [
+              {
+                "employee_id": 101,
+                "employee_name": "Aarav",
+                "department_name": "IT"
+              },
+              {
+                "employee_id": 102,
+                "employee_name": "Meera",
+                "department_name": "HR"
+              },
+              {
+                "employee_id": 103,
+                "employee_name": "Rohan",
+                "department_name": "Finance"
+              },
+              {
+                "employee_id": 104,
+                "employee_name": "Sana",
+                "department_name": "IT"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          "Use MySQL 8.0 compatible SQL.",
+          "The table names must be Departments and Employees.",
+          "Both tables must have primary keys.",
+          "Employees.department_id must reference Departments.department_id.",
+          "Do not insert an employee referencing a department that does not exist.",
+          "All supplied records must be inserted.",
+          "Use INNER JOIN to retrieve the related records.",
+          "Return the requested columns in the specified order.",
+          "Sort the result by employee_id in ascending order."
+        ],
+        "hints": [
+          "Create the Departments table before creating Employees.",
+          "Use PRIMARY KEY to uniquely identify departments and employees.",
+          "Use FOREIGN KEY (department_id) REFERENCES Departments(department_id) to establish the relationship.",
+          "Insert department records before inserting employee records.",
+          "Use INNER JOIN to combine the two tables.",
+          "Match Employees.department_id with Departments.department_id.",
+          "Use ORDER BY employee_id ASC to sort the result."
+        ],
+        "topics": [
+          "relational model",
+          "relations",
+          "primary key",
+          "foreign key",
+          "entity integrity",
+          "referential integrity",
+          "CREATE TABLE",
+          "INSERT",
+          "INNER JOIN"
+        ],
+        "complexity": {
+          "time": "The JOIN execution cost depends on the database query plan, indexes, and table sizes.",
+          "space": "The two tables store seven records in total, excluding database storage overhead."
+        },
+        "signature": {
+          "kind": "sql-script",
+          "name": "department-employee-relations",
+          "returns": "result-set"
+        },
+        "signatures": {
+          "sql": "CREATE TABLE + FOREIGN KEY + INSERT + INNER JOIN"
+        },
+        "execution": {
+          "engine": "mysql",
+          "version": "8.0",
+          "mode": "isolated-database",
+          "inputParser": "sql-script",
+          "outputSerializer": "result-set-json",
+          "allowMultipleStatements": true,
+          "setupSql": [],
+          "entryPoint": "submitted-sql",
+          "validationMode": "database-state-and-result-set",
+          "resultSet": {
+            "required": true,
+            "columnOrder": ["employee_id", "employee_name", "department_name"],
+            "sortBy": [
+              {
+                "column": "employee_id",
+                "direction": "ASC"
+              }
+            ],
+            "expectedRows": [
+              [101, "Aarav", "IT"],
+              [102, "Meera", "HR"],
+              [103, "Rohan", "Finance"],
+              [104, "Sana", "IT"]
+            ]
+          },
+          "schemaAssertions": [
+            {
+              "type": "primary-key",
+              "table": "Departments",
+              "columns": ["department_id"]
+            },
+            {
+              "type": "primary-key",
+              "table": "Employees",
+              "columns": ["employee_id"]
+            },
+            {
+              "type": "foreign-key",
+              "table": "Employees",
+              "columns": ["department_id"],
+              "referencedTable": "Departments",
+              "referencedColumns": ["department_id"]
+            },
+            {
+              "type": "not-null",
+              "table": "Departments",
+              "column": "department_name"
+            },
+            {
+              "type": "not-null",
+              "table": "Employees",
+              "column": "employee_name"
+            }
+          ]
+        },
+        "starterCode": {
+          "sql": "-- Create the Departments table\n\n\n-- Create the Employees table with a foreign key\n\n\n-- Insert department records\n\n\n-- Insert employee records\n\n\n-- Retrieve employee names and their department names using INNER JOIN\n"
+        },
+        "comparator": "sql-result-and-schema",
+        "samples": [
+          {
+            "id": "sample-1",
+            "input": "",
+            "expectedOutput": [
+              [101, "Aarav", "IT"],
+              [102, "Meera", "HR"],
+              [103, "Rohan", "Finance"],
+              [104, "Sana", "IT"]
+            ],
+            "origin": "independent",
+            "validatedBy": "reference-solution"
+          }
+        ]
+      },
+      "private": {
+        "hiddenTests": [
+          {
+            "id": "hidden-1",
+            "category": "schema",
+            "description": "Verify that both relational tables exist.",
+            "assertions": [
+              {
+                "type": "table-exists",
+                "table": "Departments"
+              },
+              {
+                "type": "table-exists",
+                "table": "Employees"
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-2",
+            "category": "primary-key",
+            "description": "Verify that both tables have their required primary keys.",
+            "assertions": [
+              {
+                "type": "primary-key",
+                "table": "Departments",
+                "columns": ["department_id"]
+              },
+              {
+                "type": "primary-key",
+                "table": "Employees",
+                "columns": ["employee_id"]
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-3",
+            "category": "referential-integrity",
+            "description": "Verify the foreign key relationship between Employees and Departments.",
+            "assertions": [
+              {
+                "type": "foreign-key",
+                "table": "Employees",
+                "columns": ["department_id"],
+                "referencedTable": "Departments",
+                "referencedColumns": ["department_id"]
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-4",
+            "category": "records",
+            "description": "Verify that all department and employee records are present.",
+            "assertions": [
+              {
+                "type": "row-count",
+                "table": "Departments",
+                "expected": 3
+              },
+              {
+                "type": "row-count",
+                "table": "Employees",
+                "expected": 4
+              }
+            ],
+            "validated": false
+          },
+          {
+            "id": "hidden-5",
+            "category": "join-result",
+            "description": "Verify that the final JOIN returns the correct employee and department names.",
+            "assertions": [
+              {
+                "type": "query-result",
+                "query": "SELECT e.employee_id, e.employee_name, d.department_name FROM Employees e INNER JOIN Departments d ON e.department_id = d.department_id ORDER BY e.employee_id ASC",
+                "expectedRows": [
+                  [101, "Aarav", "IT"],
+                  [102, "Meera", "HR"],
+                  [103, "Rohan", "Finance"],
+                  [104, "Sana", "IT"]
+                ]
+              }
+            ],
+            "validated": false
+          }
+        ],
+        "solutions": {
+          "sql": {
+            "code": "CREATE TABLE Departments (\n    department_id INT PRIMARY KEY,\n    department_name VARCHAR(50) NOT NULL\n);\n\nCREATE TABLE Employees (\n    employee_id INT PRIMARY KEY,\n    employee_name VARCHAR(50) NOT NULL,\n    department_id INT,\n    FOREIGN KEY (department_id) REFERENCES Departments(department_id)\n);\n\nINSERT INTO Departments (department_id, department_name)\nVALUES\n    (1, 'IT'),\n    (2, 'HR'),\n    (3, 'Finance');\n\nINSERT INTO Employees (employee_id, employee_name, department_id)\nVALUES\n    (101, 'Aarav', 1),\n    (102, 'Meera', 2),\n    (103, 'Rohan', 3),\n    (104, 'Sana', 1);\n\nSELECT e.employee_id, e.employee_name, d.department_name\nFROM Employees e\nINNER JOIN Departments d\n    ON e.department_id = d.department_id\nORDER BY e.employee_id ASC;",
+            "validated": false
+          }
+        }
+      }
+    },
+    {
+      "id": "dbms-104",
+      "order": 4,
+      "title": "Advantages of a DBMS",
+      "slug": "advantages-of-dbms",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-1",
+      "topicTitle": "File Systems vs DBMS",
+      "questionType": "mcq",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "3 min",
+      "tags": [
+        "dbms",
+        "file-system",
+        "data-redundancy",
+        "data-consistency",
+        "database-advantages"
+      ],
+      "learningObjectives": [
+        "Identify limitations of traditional file-based systems.",
+        "Understand data redundancy and data inconsistency.",
+        "Recognize the benefits of database management systems."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored conceptual question."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "quiz",
+        "statement": "Which of the following is a common problem associated with traditional file-based systems that a Database Management System helps address?",
+        "questionFormat": "single-choice",
+        "options": [
+          {
+            "id": "A",
+            "text": "Data redundancy and data inconsistency"
+          },
+          {
+            "id": "B",
+            "text": "Automatic query optimization"
+          },
+          {
+            "id": "C",
+            "text": "Centralized transaction management"
+          },
+          {
+            "id": "D",
+            "text": "Built-in relational integrity constraints"
+          }
+        ],
+        "correctOption": "A",
+        "explanation": "Traditional file-based systems may store the same information in multiple files. When one copy is updated but another is not, the information becomes inconsistent. A DBMS provides centralized management and mechanisms that help reduce unnecessary duplication and maintain consistency.",
+        "optionExplanations": {
+          "A": "Correct. Data redundancy means storing duplicate copies of information. Inconsistent updates across those copies can result in conflicting data.",
+          "B": "Incorrect. Query optimization is a DBMS capability, not a typical problem of traditional file systems.",
+          "C": "Incorrect. Transaction management is a database capability that helps coordinate operations.",
+          "D": "Incorrect. Relational integrity constraints are provided by relational database systems, not a common file-system limitation."
+        },
+        "hints": [
+          "Think about what happens when the same student or employee information is stored in multiple files.",
+          "Consider what happens if one file is updated while another copy remains unchanged."
+        ],
+        "topics": [
+          "file systems",
+          "DBMS",
+          "data redundancy",
+          "data inconsistency",
+          "database advantages"
+        ]
+      },
+      "private": {
+        "answer": {
+          "correctOption": "A",
+          "validated": false
+        }
+      }
+    },
+    {
+      "id": "dbms-105",
+      "order": 5,
+      "title": "Physical Data Independence",
+      "slug": "physical-data-independence",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-2",
+      "topicTitle": "Three-Schema Architecture & Data Independence",
+      "questionType": "mcq",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "3 min",
+      "tags": [
+        "dbms",
+        "three-schema-architecture",
+        "internal-schema",
+        "conceptual-schema",
+        "physical-data-independence"
+      ],
+      "learningObjectives": [
+        "Identify the three levels of database architecture.",
+        "Distinguish physical and logical data independence.",
+        "Understand the relationship between internal and conceptual schemas."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored conceptual question."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "quiz",
+        "statement": "Which type of data independence allows changes to the internal schema, such as changing the physical storage structure or adding an index, without requiring changes to the conceptual schema?",
+        "questionFormat": "single-choice",
+        "options": [
+          {
+            "id": "A",
+            "text": "Logical data independence"
+          },
+          {
+            "id": "B",
+            "text": "Physical data independence"
+          },
+          {
+            "id": "C",
+            "text": "External data independence"
+          },
+          {
+            "id": "D",
+            "text": "Application data independence"
+          }
+        ],
+        "correctOption": "B",
+        "explanation": "Physical data independence is the ability to change the internal schema without changing the conceptual schema. For example, a database administrator may add an index or change the way records are physically stored without changing the logical table definitions.",
+        "optionExplanations": {
+          "A": "Incorrect. Logical data independence concerns changes to the conceptual schema without requiring changes to external views or application programs.",
+          "B": "Correct. Physical data independence separates physical storage details from the conceptual structure of the database.",
+          "C": "Incorrect. External data independence is not the standard name for this level of data independence.",
+          "D": "Incorrect. Application data independence is not the standard term used in the three-schema architecture."
+        },
+        "hints": [
+          "Remember the three levels: external, conceptual, and internal.",
+          "Physical storage belongs to the internal level.",
+          "Changes to the internal level without affecting the conceptual level are called physical data independence."
+        ],
+        "topics": [
+          "three-schema architecture",
+          "internal schema",
+          "conceptual schema",
+          "physical data independence",
+          "database abstraction"
+        ]
+      },
+      "private": {
+        "answer": {
+          "correctOption": "B",
+          "validated": false
+        }
+      }
+    },
+    {
+      "id": "dbms-106",
+      "order": 6,
+      "title": "Purpose of a Foreign Key",
+      "slug": "purpose-of-foreign-key",
+      "moduleId": "dbms-m1",
+      "moduleTitle": "Introduction to Databases & Architecture",
+      "topicId": "dbms-1-3",
+      "topicTitle": "Relational Model & Integrity Constraints",
+      "questionType": "mcq",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "3 min",
+      "tags": [
+        "dbms",
+        "relational-model",
+        "foreign-key",
+        "referential-integrity",
+        "database-constraints"
+      ],
+      "learningObjectives": [
+        "Understand the purpose of a foreign key.",
+        "Recognize relationships between relational tables.",
+        "Understand referential integrity."
+      ],
+      "content": {
+        "status": "complete",
+        "source": {
+          "type": "independent",
+          "url": null,
+          "verification": "original",
+          "checkedOn": "2026-12-09",
+          "note": "Original Arcanum-authored conceptual question."
+        },
+        "sourceMatch": "independent",
+        "executionMode": "quiz",
+        "statement": "What is the primary purpose of a foreign key in a relational database?",
+        "questionFormat": "single-choice",
+        "options": [
+          {
+            "id": "A",
+            "text": "To uniquely identify every row in the same table"
+          },
+          {
+            "id": "B",
+            "text": "To automatically sort records in a table"
+          },
+          {
+            "id": "C",
+            "text": "To establish a relationship between tables and enforce referential integrity"
+          },
+          {
+            "id": "D",
+            "text": "To prevent every type of duplicate value in a table"
+          }
+        ],
+        "correctOption": "C",
+        "explanation": "A foreign key is a column or group of columns in one table that references a candidate key, commonly a primary key, in another table. It establishes a relationship between the tables and helps enforce referential integrity by preventing references to nonexistent parent records.",
+        "optionExplanations": {
+          "A": "Incorrect. A primary key uniquely identifies each row in its own table. A foreign key is used to reference a key in another table.",
+          "B": "Incorrect. Sorting is performed using ORDER BY in a SELECT query. A foreign key does not automatically sort records.",
+          "C": "Correct. A foreign key connects related tables and helps maintain referential integrity.",
+          "D": "Incorrect. A foreign key does not prohibit all duplicate values. Multiple child records can reference the same parent record."
+        },
+        "hints": [
+          "Think about how an employee record can refer to an existing department.",
+          "A foreign key points to a key in another table.",
+          "The rule that prevents invalid references is called referential integrity."
+        ],
+        "topics": [
+          "relational model",
+          "foreign key",
+          "primary key",
+          "referential integrity",
+          "database constraints"
+        ]
+      },
+      "private": {
+        "answer": {
+          "correctOption": "C",
+          "validated": false
+        }
+      }
+    }
+  ]
+}

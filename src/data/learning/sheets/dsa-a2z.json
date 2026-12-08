@@ -578,7 +578,7 @@
         },
         "sourceMatch": "unknown",
         "executionMode": "function",
-        "statement": "Given an integer n, print an n by n square of asterisks. Each row contains n asterisks separated by a single space. Print the pattern using the function provided to you.",
+        "statement": "Given an integer n, print an n by n square of asterisks (*) . Each row contains n asterisks separated by a single space. Print the pattern using the function provided to you.",
         "inputFormat": "A single integer n, representing the number of rows (and the number of columns for square patterns).",
         "outputFormat": "Return an array of strings, with one pattern row per string. Preserve the required spaces between values and do not add trailing spaces.",
         "examples": [
@@ -602,11 +602,7 @@
           "For each row, append n asterisks separated by one space.",
           "Join the rows with newline characters."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern1",
@@ -778,61 +774,72 @@
       "stepTitle": "Beginner Problems",
       "topic": "Patterns",
       "tier": "basic",
-      "difficulty": "",
-      "difficultySource": "",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
       "platform": "takeuforward",
-      "url": "https://takeuforward.org/practice/dsa/pattern-2?category=patterns\u0026source=strivers-a2z-dsa-sheet",
+      "url": "https://takeuforward.org/practice/dsa/pattern-2?category=patterns&source=strivers-a2z-dsa-sheet",
       "altUrls": [],
       "article": null,
-      "video": "https://www.youtube.com/watch?v=tNm_NNSB3_w\u0026list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz\u0026index=3",
+      "video": "https://www.youtube.com/watch?v=tNm_NNSB3_w&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=3",
       "premium": false,
       "duration": "3 min",
       "slug": "pattern-2",
       "lcSlug": "",
       "moduleId": "dsa-m1",
-      "moduleTitle": "Beginner Problems \u0026 Patterns",
+      "moduleTitle": "Beginner Problems & Patterns",
       "topicId": "dsa-1-1",
-      "topicTitle": "Star \u0026 Number Patterns",
+      "topicTitle": "Star & Number Patterns",
       "mappingConfidence": "High",
       "mappingNote": "Original A2Z topic directly matches.",
       "content": {
         "status": "complete",
         "source": {
           "type": "independent",
-          "url": "https://takeuforward.org/practice/dsa/pattern-2?category=patterns\u0026source=strivers-a2z-dsa-sheet",
+          "url": "https://takeuforward.org/practice/dsa/pattern-2?category=patterns&source=strivers-a2z-dsa-sheet",
           "verification": "unverified",
           "checkedOn": null,
           "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
         },
         "sourceMatch": "unknown",
         "executionMode": "function",
-        "statement": "Given an integer n, generate and return the Print a left-aligned right triangle: row i contains i asterisks. Return one string per output row, with no trailing spaces on any row.",
-        "inputFormat": "A single integer n.",
-        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "statement": "Given an integer n, generate and return a left-aligned right triangle pattern of asterisks (*). The pattern must contain n rows. Row i contains exactly i asterisks separated by a single space. Return one string per output row without trailing spaces.",
+        "inputFormat": "A single integer n representing the number of rows.",
+        "outputFormat": "Return an array of n strings. Each string represents one row of the pattern. Separate adjacent asterisks with exactly one space and do not add trailing spaces.",
         "examples": [
           {
             "input": "3",
             "output": "*\n* *\n* * *",
-            "explanation": "The output contains 3 rows for n = 3."
+            "explanation": "The pattern contains 3 rows. The first row has 1 asterisk, the second has 2, and the third has 3."
+          },
+          {
+            "input": "5",
+            "output": "*\n* *\n* * *\n* * * *\n* * * * *",
+            "explanation": "Each row contains one more asterisk than the previous row."
           }
         ],
         "constraints": [
-          "1 \u003c= n \u003c= 25",
-          "Use the exact row order and spacing illustrated by the sample."
+          "1 <= n <= 25",
+          "Print exactly n rows.",
+          "Row i must contain exactly i asterisks.",
+          "Separate adjacent asterisks with one space.",
+          "Do not include trailing spaces."
         ],
         "complexity": {
           "time": "O(n^2)",
           "space": "O(n^2) for the returned rows"
         },
         "hints": [
-          "Build the output one row at a time.",
-          "Use loops for row positions and inner loops for characters or values.",
-          "Avoid trailing spaces; include only spaces that are part of the pattern."
+          "Use an outer loop to generate n rows.",
+          "For each row i, generate exactly i asterisks.",
+          "Use an inner loop to append the asterisks.",
+          "Separate consecutive asterisks with one space.",
+          "Store each completed row in the result array."
         ],
         "topics": [
           "patterns",
           "nested loops",
-          "string construction"
+          "string construction",
+          "iteration"
         ],
         "signature": {
           "kind": "function",
@@ -846,18 +853,48 @@
           "returns": "string[]"
         },
         "signatures": {
-          "python": "pattern2(n: int) -\u003e list[str]",
-          "javascript": "pattern2(n: number) -\u003e string[]",
-          "typescript": "pattern2(n: number) -\u003e string[]",
-          "java": "pattern2(n: int) -\u003e String[]",
-          "cpp": "pattern2(n: int) -\u003e vector\u003cstring\u003e"
+          "python": "pattern2(n: int) -> list[str]",
+          "javascript": "pattern2(n: number) -> string[]",
+          "typescript": "pattern2(n: number) -> string[]",
+          "java": "pattern2(n: int) -> String[]",
+          "cpp": "pattern2(n: int) -> vector<string>"
+        },
+        "execution": {
+          "inputParser": "tokens",
+          "outputSerializer": "newline-joined-lines",
+          "entryPoint": "pattern2",
+          "drivers": {
+            "python": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern2"
+            },
+            "javascript": {
+              "kind": "function",
+              "functionName": "pattern2"
+            },
+            "typescript": {
+              "kind": "function",
+              "functionName": "pattern2"
+            },
+            "java": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern2"
+            },
+            "cpp": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern2"
+            }
+          }
         },
         "starterCode": {
-          "python": "class Solution:\n    def pattern2(self, n: int) -\u003e list[str]:\n        # TODO: implement\n        pass",
-          "javascript": "function pattern2(n) {\n  // TODO: implement\n}",
-          "typescript": "function pattern2(n: number): string[] {\n  // TODO: implement\n}",
-          "java": "class Solution {\n    public String[] pattern2(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
-          "cpp": "#include \u003cbits/stdc++.h\u003e\nusing namespace std;\n\nclass Solution {\npublic:\n    vector\u003cstring\u003e pattern2(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+          "python": "class Solution:\n    def pattern2(self, n: int) -> list[str]:\n        # Write your solution here\n        pass",
+          "javascript": "function pattern2(n) {\n  // Write your solution here\n}",
+          "typescript": "function pattern2(n: number): string[] {\n  // Write your solution here\n}",
+          "java": "class Solution {\n    public String[] pattern2(int n) {\n        // Write your solution here\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern2(int n) {\n        // Write your solution here\n        return {};\n    }\n};"
         },
         "comparator": "exact-lines",
         "samples": [
@@ -866,18 +903,101 @@
             "input": "3",
             "expectedOutput": "*\n* *\n* * *",
             "origin": "independent",
-            "validatedBy": "manual"
+            "validatedBy": "reference-solution"
           },
           {
             "id": "sample-2",
             "input": "1",
             "expectedOutput": "*",
             "origin": "independent",
-            "validatedBy": "manual"
+            "validatedBy": "reference-solution"
+          },
+          {
+            "id": "sample-3",
+            "input": "5",
+            "expectedOutput": "*\n* *\n* * *\n* * * *\n* * * * *",
+            "origin": "independent",
+            "validatedBy": "reference-solution"
           }
         ]
+      },
+      "private": {
+        "hiddenTests": [
+          {
+            "id": "hidden-1",
+            "input": "1",
+            "expectedOutput": "*",
+            "category": "boundary",
+            "validated": true
+          },
+          {
+            "id": "hidden-2",
+            "input": "2",
+            "expectedOutput": "*\n* *",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-3",
+            "input": "4",
+            "expectedOutput": "*\n* *\n* * *\n* * * *",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-4",
+            "input": "8",
+            "expectedOutput": "*\n* *\n* * *\n* * * *\n* * * * *\n* * * * * *\n* * * * * * *\n* * * * * * * *",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-5",
+            "input": "10",
+            "expectedOutput": "*\n* *\n* * *\n* * * *\n* * * * *\n* * * * * *\n* * * * * * *\n* * * * * * * *\n* * * * * * * * *\n* * * * * * * * * *",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-6",
+            "input": "15",
+            "expectedOutput": "*\n* *\n* * *\n* * * *\n* * * * *\n* * * * * *\n* * * * * * *\n* * * * * * * *\n* * * * * * * * *\n* * * * * * * * * *\n* * * * * * * * * * *\n* * * * * * * * * * * *\n* * * * * * * * * * * * *\n* * * * * * * * * * * * * *\n* * * * * * * * * * * * * * *",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-7",
+            "input": "25",
+            "expectedOutput": "*\n* *\n* * *\n* * * *\n* * * * *\n* * * * * *\n* * * * * * *\n* * * * * * * *\n* * * * * * * * *\n* * * * * * * * * *\n* * * * * * * * * * *\n* * * * * * * * * * * *\n* * * * * * * * * * * * *\n* * * * * * * * * * * * * *\n* * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * * * * * *\n* * * * * * * * * * * * * * * * * * * * * * * * *",
+            "category": "boundary",
+            "validated": true
+          }
+        ],
+        "solutions": {
+          "python": {
+            "code": "class Solution:\n    def pattern2(self, n: int) -> list[str]:\n        return [\" \".join([\"*\"] * i) for i in range(1, n + 1)]",
+            "validated": true
+          },
+          "javascript": {
+            "code": "function pattern2(n) {\n  return Array.from({ length: n }, (_, i) => Array(i + 1).fill('*').join(' '));\n}",
+            "validated": true
+          },
+          "typescript": {
+            "code": "function pattern2(n: number): string[] {\n  return Array.from({ length: n }, (_, i) => Array(i + 1).fill('*').join(' '));\n}",
+            "validated": true
+          },
+          "java": {
+            "code": "class Solution {\n    public String[] pattern2(int n) {\n        String[] result = new String[n];\n        for (int i = 0; i < n; i++) {\n            StringJoiner row = new StringJoiner(\" \");\n            for (int j = 0; j <= i; j++) row.add(\"*\");\n            result[i] = row.toString();\n        }\n        return result;\n    }\n}",
+            "validated": true
+          },
+          "cpp": {
+            "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern2(int n) {\n        vector<string> result;\n        for (int i = 1; i <= n; i++) {\n            string row;\n            for (int j = 0; j < i; j++) {\n                if (j > 0) row += ' ';\n                row += '*';\n            }\n            result.push_back(row);\n        }\n        return result;\n    }\n};",
+            "validated": true
+          }
+        }
       }
     },
+
     {
       "id": "a2z-416",
       "order": 3,
@@ -886,61 +1006,73 @@
       "stepTitle": "Beginner Problems",
       "topic": "Patterns",
       "tier": "basic",
-      "difficulty": "",
-      "difficultySource": "",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
       "platform": "takeuforward",
-      "url": "https://takeuforward.org/practice/dsa/pattern-3?category=patterns\u0026source=strivers-a2z-dsa-sheet",
+      "url": "https://takeuforward.org/practice/dsa/pattern-3?category=patterns&source=strivers-a2z-dsa-sheet",
       "altUrls": [],
       "article": null,
-      "video": "https://www.youtube.com/watch?v=tNm_NNSB3_w\u0026list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz\u0026index=3",
+      "video": "https://www.youtube.com/watch?v=tNm_NNSB3_w&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=3",
       "premium": false,
       "duration": "2 min",
       "slug": "pattern-3",
       "lcSlug": "",
       "moduleId": "dsa-m1",
-      "moduleTitle": "Beginner Problems \u0026 Patterns",
+      "moduleTitle": "Beginner Problems & Patterns",
       "topicId": "dsa-1-1",
-      "topicTitle": "Star \u0026 Number Patterns",
+      "topicTitle": "Star & Number Patterns",
       "mappingConfidence": "High",
       "mappingNote": "Original A2Z topic directly matches.",
       "content": {
         "status": "complete",
         "source": {
           "type": "independent",
-          "url": "https://takeuforward.org/practice/dsa/pattern-3?category=patterns\u0026source=strivers-a2z-dsa-sheet",
+          "url": "https://takeuforward.org/practice/dsa/pattern-3?category=patterns&source=strivers-a2z-dsa-sheet",
           "verification": "unverified",
           "checkedOn": null,
           "note": "Original Arcanum-authored learning content. Not copied from or independently verified against the linked catalogue page."
         },
         "sourceMatch": "unknown",
         "executionMode": "function",
-        "statement": "Given an integer n, generate and return the Print a left-aligned right triangle: row i contains the integers 1 through i, separated by spaces. Return one string per output row, with no trailing spaces on any row.",
-        "inputFormat": "A single integer n.",
-        "outputFormat": "Return an array of n pattern rows (or the defined expanded row count for symmetric patterns). Rows are compared exactly, including leading spaces.",
+        "statement": "Given an integer n, generate and return a left-aligned number triangle. The pattern contains n rows. Row i contains the integers from 1 through i, separated by a single space. Return one string per output row without trailing spaces.",
+        "inputFormat": "A single integer n representing the number of rows.",
+        "outputFormat": "Return an array of n strings. Each row contains consecutive integers starting from 1 and ending at the row number. Separate numbers with exactly one space and do not add trailing spaces.",
         "examples": [
           {
             "input": "3",
             "output": "1\n1 2\n1 2 3",
-            "explanation": "The output contains 3 rows for n = 3."
+            "explanation": "The pattern contains 3 rows. Row 1 contains 1, row 2 contains 1 and 2, and row 3 contains 1, 2, and 3."
+          },
+          {
+            "input": "5",
+            "output": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5",
+            "explanation": "Each row contains consecutive integers from 1 up to the current row number."
           }
         ],
         "constraints": [
-          "1 \u003c= n \u003c= 25",
-          "Use the exact row order and spacing illustrated by the sample."
+          "1 <= n <= 25",
+          "Print exactly n rows.",
+          "Row i must contain integers from 1 through i.",
+          "Separate adjacent integers with exactly one space.",
+          "Do not include trailing spaces."
         ],
         "complexity": {
           "time": "O(n^2)",
           "space": "O(n^2) for the returned rows"
         },
         "hints": [
-          "Build the output one row at a time.",
-          "Use loops for row positions and inner loops for characters or values.",
-          "Avoid trailing spaces; include only spaces that are part of the pattern."
+          "Use an outer loop to generate n rows.",
+          "For each row i, start a sequence from 1.",
+          "Use an inner loop to generate numbers from 1 through i.",
+          "Separate consecutive numbers with one space.",
+          "Store each completed row in the result array."
         ],
         "topics": [
           "patterns",
           "nested loops",
-          "string construction"
+          "number patterns",
+          "string construction",
+          "iteration"
         ],
         "signature": {
           "kind": "function",
@@ -954,18 +1086,48 @@
           "returns": "string[]"
         },
         "signatures": {
-          "python": "pattern3(n: int) -\u003e list[str]",
-          "javascript": "pattern3(n: number) -\u003e string[]",
-          "typescript": "pattern3(n: number) -\u003e string[]",
-          "java": "pattern3(n: int) -\u003e String[]",
-          "cpp": "pattern3(n: int) -\u003e vector\u003cstring\u003e"
+          "python": "pattern3(n: int) -> list[str]",
+          "javascript": "pattern3(n: number) -> string[]",
+          "typescript": "pattern3(n: number) -> string[]",
+          "java": "pattern3(n: int) -> String[]",
+          "cpp": "pattern3(n: int) -> vector<string>"
+        },
+        "execution": {
+          "inputParser": "tokens",
+          "outputSerializer": "newline-joined-lines",
+          "entryPoint": "pattern3",
+          "drivers": {
+            "python": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern3"
+            },
+            "javascript": {
+              "kind": "function",
+              "functionName": "pattern3"
+            },
+            "typescript": {
+              "kind": "function",
+              "functionName": "pattern3"
+            },
+            "java": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern3"
+            },
+            "cpp": {
+              "kind": "class-method",
+              "className": "Solution",
+              "methodName": "pattern3"
+            }
+          }
         },
         "starterCode": {
-          "python": "class Solution:\n    def pattern3(self, n: int) -\u003e list[str]:\n        # TODO: implement\n        pass",
-          "javascript": "function pattern3(n) {\n  // TODO: implement\n}",
-          "typescript": "function pattern3(n: number): string[] {\n  // TODO: implement\n}",
-          "java": "class Solution {\n    public String[] pattern3(int n) {\n        // TODO: implement\n        return new String[0];\n    }\n}",
-          "cpp": "#include \u003cbits/stdc++.h\u003e\nusing namespace std;\n\nclass Solution {\npublic:\n    vector\u003cstring\u003e pattern3(int n) {\n        // TODO: implement\n        return {};\n    }\n};"
+          "python": "class Solution:\n    def pattern3(self, n: int) -> list[str]:\n        # Write your solution here\n        pass",
+          "javascript": "function pattern3(n) {\n  // Write your solution here\n}",
+          "typescript": "function pattern3(n: number): string[] {\n  // Write your solution here\n}",
+          "java": "class Solution {\n    public String[] pattern3(int n) {\n        // Write your solution here\n        return new String[0];\n    }\n}",
+          "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern3(int n) {\n        // Write your solution here\n        return {};\n    }\n};"
         },
         "comparator": "exact-lines",
         "samples": [
@@ -974,16 +1136,98 @@
             "input": "3",
             "expectedOutput": "1\n1 2\n1 2 3",
             "origin": "independent",
-            "validatedBy": "manual"
+            "validatedBy": "reference-solution"
           },
           {
             "id": "sample-2",
             "input": "1",
             "expectedOutput": "1",
             "origin": "independent",
-            "validatedBy": "manual"
+            "validatedBy": "reference-solution"
+          },
+          {
+            "id": "sample-3",
+            "input": "5",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5",
+            "origin": "independent",
+            "validatedBy": "reference-solution"
           }
         ]
+      },
+      "private": {
+        "hiddenTests": [
+          {
+            "id": "hidden-1",
+            "input": "1",
+            "expectedOutput": "1",
+            "category": "boundary",
+            "validated": true
+          },
+          {
+            "id": "hidden-2",
+            "input": "2",
+            "expectedOutput": "1\n1 2",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-3",
+            "input": "4",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-4",
+            "input": "8",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5\n1 2 3 4 5 6\n1 2 3 4 5 6 7\n1 2 3 4 5 6 7 8",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-5",
+            "input": "10",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5\n1 2 3 4 5 6\n1 2 3 4 5 6 7\n1 2 3 4 5 6 7 8\n1 2 3 4 5 6 7 8 9\n1 2 3 4 5 6 7 8 9 10",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-6",
+            "input": "15",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5\n1 2 3 4 5 6\n1 2 3 4 5 6 7\n1 2 3 4 5 6 7 8\n1 2 3 4 5 6 7 8 9\n1 2 3 4 5 6 7 8 9 10\n1 2 3 4 5 6 7 8 9 10 11\n1 2 3 4 5 6 7 8 9 10 11 12\n1 2 3 4 5 6 7 8 9 10 11 12 13\n1 2 3 4 5 6 7 8 9 10 11 12 13 14\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15",
+            "category": "normal",
+            "validated": true
+          },
+          {
+            "id": "hidden-7",
+            "input": "25",
+            "expectedOutput": "1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5\n1 2 3 4 5 6\n1 2 3 4 5 6 7\n1 2 3 4 5 6 7 8\n1 2 3 4 5 6 7 8 9\n1 2 3 4 5 6 7 8 9 10\n1 2 3 4 5 6 7 8 9 10 11\n1 2 3 4 5 6 7 8 9 10 11 12\n1 2 3 4 5 6 7 8 9 10 11 12 13\n1 2 3 4 5 6 7 8 9 10 11 12 13 14\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25",
+            "category": "boundary",
+            "validated": true
+          }
+        ],
+        "solutions": {
+          "python": {
+            "code": "class Solution:\n    def pattern3(self, n: int) -> list[str]:\n        return [\" \".join(str(j) for j in range(1, i + 1)) for i in range(1, n + 1)]",
+            "validated": true
+          },
+          "javascript": {
+            "code": "function pattern3(n) {\n  return Array.from({ length: n }, (_, i) => Array.from({ length: i + 1 }, (_, j) => j + 1).join(' '));\n}",
+            "validated": true
+          },
+          "typescript": {
+            "code": "function pattern3(n: number): string[] {\n  return Array.from({ length: n }, (_, i) => Array.from({ length: i + 1 }, (_, j) => j + 1).join(' '));\n}",
+            "validated": true
+          },
+          "java": {
+            "code": "class Solution {\n    public String[] pattern3(int n) {\n        String[] result = new String[n];\n        for (int i = 1; i <= n; i++) {\n            StringJoiner row = new StringJoiner(\" \");\n            for (int j = 1; j <= i; j++) row.add(String.valueOf(j));\n            result[i - 1] = row.toString();\n        }\n        return result;\n    }\n}",
+            "validated": true
+          },
+          "cpp": {
+            "code": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> pattern3(int n) {\n        vector<string> result;\n        for (int i = 1; i <= n; i++) {\n            string row;\n            for (int j = 1; j <= i; j++) {\n                if (j > 1) row += ' ';\n                row += to_string(j);\n            }\n            result.push_back(row);\n        }\n        return result;\n    }\n};",
+            "validated": true
+          }
+        }
       }
     },
     {
@@ -1045,11 +1289,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern4",
@@ -1153,11 +1393,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern5",
@@ -1261,11 +1497,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern6",
@@ -1369,11 +1601,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern7",
@@ -1477,11 +1705,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern8",
@@ -1585,11 +1809,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern9",
@@ -1693,11 +1913,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern10",
@@ -1801,11 +2017,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern11",
@@ -1909,11 +2121,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern12",
@@ -2017,11 +2225,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern13",
@@ -2125,11 +2329,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern14",
@@ -2233,11 +2433,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern15",
@@ -2341,11 +2537,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern16",
@@ -2449,11 +2641,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern17",
@@ -2557,11 +2745,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern18",
@@ -2665,11 +2849,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern19",
@@ -2773,11 +2953,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern20",
@@ -2881,11 +3057,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern21",
@@ -2989,11 +3161,7 @@
           "Use loops for row positions and inner loops for characters or values.",
           "Avoid trailing spaces; include only spaces that are part of the pattern."
         ],
-        "topics": [
-          "patterns",
-          "nested loops",
-          "string construction"
-        ],
+        "topics": ["patterns", "nested loops", "string construction"],
         "signature": {
           "kind": "function",
           "name": "pattern22",
@@ -3094,9 +3262,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^18"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^18"],
         "complexity": {
           "time": "O(log10(n))",
           "space": "O(1)"
@@ -3105,10 +3271,7 @@
           "Repeatedly divide by 10 and count the iterations.",
           "Handle n = 0 before the loop."
         ],
-        "topics": [
-          "math",
-          "digit manipulation"
-        ],
+        "topics": ["math", "digit manipulation"],
         "signature": {
           "kind": "function",
           "name": "countDigits",
@@ -3204,9 +3367,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^18"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^18"],
         "complexity": {
           "time": "O(log10(n))",
           "space": "O(1)"
@@ -3215,10 +3376,7 @@
           "Extract the last digit with n % 10.",
           "A digit is odd when digit % 2 != 0."
         ],
-        "topics": [
-          "math",
-          "digit manipulation"
-        ],
+        "topics": ["math", "digit manipulation"],
         "signature": {
           "kind": "function",
           "name": "countOddDigits",
@@ -3324,9 +3482,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "-2^31 \u003c= x \u003c= 2^31 - 1"
-        ],
+        "constraints": ["-2^31 \u003c= x \u003c= 2^31 - 1"],
         "complexity": {
           "time": "O(log10(|x|))",
           "space": "O(1)"
@@ -3335,10 +3491,7 @@
           "Separate the sign from the magnitude.",
           "Check overflow before appending each digit."
         ],
-        "topics": [
-          "math",
-          "integer overflow"
-        ],
+        "topics": ["math", "integer overflow"],
         "signature": {
           "kind": "function",
           "name": "reverseInteger",
@@ -3444,9 +3597,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "-2^31 \u003c= x \u003c= 2^31 - 1"
-        ],
+        "constraints": ["-2^31 \u003c= x \u003c= 2^31 - 1"],
         "complexity": {
           "time": "O(log10(x))",
           "space": "O(1)"
@@ -3455,10 +3606,7 @@
           "A negative number cannot be a palindrome.",
           "You can reverse only half the digits to avoid overflow."
         ],
-        "topics": [
-          "math",
-          "palindrome"
-        ],
+        "topics": ["math", "palindrome"],
         "signature": {
           "kind": "function",
           "name": "isPalindromeNumber",
@@ -3554,9 +3702,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^18"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^18"],
         "complexity": {
           "time": "O(log10(n))",
           "space": "O(1)"
@@ -3565,10 +3711,7 @@
           "Inspect each last digit using modulo 10.",
           "Keep the maximum digit seen so far."
         ],
-        "topics": [
-          "math",
-          "digit manipulation"
-        ],
+        "topics": ["math", "digit manipulation"],
         "signature": {
           "kind": "function",
           "name": "largestDigit",
@@ -3664,9 +3807,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 18"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 18"],
         "complexity": {
           "time": "O(n)",
           "space": "O(1)"
@@ -3675,10 +3816,7 @@
           "Start the result at 1.",
           "Multiply by every integer from 2 through n."
         ],
-        "topics": [
-          "math",
-          "factorial"
-        ],
+        "topics": ["math", "factorial"],
         "signature": {
           "kind": "function",
           "name": "factorial",
@@ -3784,9 +3922,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^9"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^9"],
         "complexity": {
           "time": "O(d)",
           "space": "O(1)"
@@ -3795,10 +3931,7 @@
           "Count the digits first.",
           "For each digit d, add d raised to that digit count."
         ],
-        "topics": [
-          "math",
-          "number theory"
-        ],
+        "topics": ["math", "number theory"],
         "signature": {
           "kind": "function",
           "name": "isArmstrong",
@@ -3904,9 +4037,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "1 \u003c= n \u003c= 10^9"
-        ],
+        "constraints": ["1 \u003c= n \u003c= 10^9"],
         "complexity": {
           "time": "O(sqrt(n))",
           "space": "O(1)"
@@ -3915,10 +4046,7 @@
           "1 is not a perfect number.",
           "Check divisor pairs only up to the square root."
         ],
-        "topics": [
-          "math",
-          "divisors"
-        ],
+        "topics": ["math", "divisors"],
         "signature": {
           "kind": "function",
           "name": "isPerfectNumber",
@@ -4024,9 +4152,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^9"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^9"],
         "complexity": {
           "time": "O(sqrt(n))",
           "space": "O(1)"
@@ -4035,10 +4161,7 @@
           "Numbers below 2 are not prime.",
           "If a divisor d exists, a paired divisor is at most sqrt(n)."
         ],
-        "topics": [
-          "math",
-          "prime numbers"
-        ],
+        "topics": ["math", "prime numbers"],
         "signature": {
           "kind": "function",
           "name": "isPrime",
@@ -4134,9 +4257,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= n \u003c= 10^6"
-        ],
+        "constraints": ["0 \u003c= n \u003c= 10^6"],
         "complexity": {
           "time": "O(n log log n)",
           "space": "O(n)"
@@ -4145,11 +4266,7 @@
           "Use the Sieve of Eratosthenes.",
           "When marking multiples of p, start at p * p."
         ],
-        "topics": [
-          "math",
-          "sieve",
-          "prime numbers"
-        ],
+        "topics": ["math", "sieve", "prime numbers"],
         "signature": {
           "kind": "function",
           "name": "countPrimesUpToN",
@@ -4262,11 +4379,7 @@
           "Use the Euclidean algorithm.",
           "Replace (a, b) with (b, a % b) until b becomes 0."
         ],
-        "topics": [
-          "math",
-          "gcd",
-          "euclidean algorithm"
-        ],
+        "topics": ["math", "gcd", "euclidean algorithm"],
         "signature": {
           "kind": "function",
           "name": "gcd",
@@ -4383,11 +4496,7 @@
           "Use LCM(a,b) = (a / GCD(a,b)) * b.",
           "Divide before multiplying to reduce overflow risk."
         ],
-        "topics": [
-          "math",
-          "lcm",
-          "gcd"
-        ],
+        "topics": ["math", "lcm", "gcd"],
         "signature": {
           "kind": "function",
           "name": "lcm",
@@ -4492,9 +4601,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "1 \u003c= n \u003c= 10^9"
-        ],
+        "constraints": ["1 \u003c= n \u003c= 10^9"],
         "complexity": {
           "time": "O(sqrt(n) + k log k)",
           "space": "O(k)"
@@ -4503,10 +4610,7 @@
           "Scan d only while d * d \u003c= n.",
           "Collect the paired divisor n / d separately, then append pairs in sorted order."
         ],
-        "topics": [
-          "math",
-          "divisors"
-        ],
+        "topics": ["math", "divisors"],
         "signature": {
           "kind": "function",
           "name": "divisors",
@@ -4619,10 +4723,7 @@
           "Initialize a running total to zero.",
           "Use a 64-bit accumulator because the sum may exceed 32-bit range."
         ],
-        "topics": [
-          "arrays",
-          "iteration"
-        ],
+        "topics": ["arrays", "iteration"],
         "signature": {
           "kind": "function",
           "name": "sumArray",
@@ -4730,10 +4831,7 @@
           "A value is odd when its remainder modulo 2 is non-zero.",
           "This condition also works for negative odd integers."
         ],
-        "topics": [
-          "arrays",
-          "counting"
-        ],
+        "topics": ["arrays", "counting"],
         "signature": {
           "kind": "function",
           "name": "countOdd",
@@ -4846,10 +4944,7 @@
           "Compare each element with its predecessor.",
           "A decrease at any position makes the array unsorted."
         ],
-        "topics": [
-          "arrays",
-          "linear scan"
-        ],
+        "topics": ["arrays", "linear scan"],
         "signature": {
           "kind": "function",
           "name": "isSorted",
@@ -4962,10 +5057,7 @@
           "Use two pointers at the beginning and end.",
           "Swap their values and move both pointers inward."
         ],
-        "topics": [
-          "arrays",
-          "two pointers"
-        ],
+        "topics": ["arrays", "two pointers"],
         "signature": {
           "kind": "function",
           "name": "reverseArray",
@@ -5073,10 +5165,7 @@
           "Count each value with a hash map.",
           "Compare frequency first, then choose the smaller value on a tie."
         ],
-        "topics": [
-          "hashing",
-          "frequency counting"
-        ],
+        "topics": ["hashing", "frequency counting"],
         "signature": {
           "kind": "function",
           "name": "highestFrequencyElement",
@@ -5184,10 +5273,7 @@
           "Build a value-to-frequency map.",
           "Find the second distinct frequency, not merely the second value in sorted order."
         ],
-        "topics": [
-          "hashing",
-          "frequency counting"
-        ],
+        "topics": ["hashing", "frequency counting"],
         "signature": {
           "kind": "function",
           "name": "secondHighestFrequencyElement",
@@ -5295,10 +5381,7 @@
           "Count the occurrences of each distinct value.",
           "Track the smallest and largest counts."
         ],
-        "topics": [
-          "hashing",
-          "frequency counting"
-        ],
+        "topics": ["hashing", "frequency counting"],
         "signature": {
           "kind": "function",
           "name": "sumOfMinAndMaxFrequency",
@@ -5399,9 +5482,7 @@
             "explanation": "The characters are returned in reverse order."
           }
         ],
-        "constraints": [
-          "0 \u003c= s.length \u003c= 10^5"
-        ],
+        "constraints": ["0 \u003c= s.length \u003c= 10^5"],
         "complexity": {
           "time": "O(n)",
           "space": "O(n)"
@@ -5410,10 +5491,7 @@
           "Use two pointers or build the result from the end.",
           "Do not trim or discard whitespace."
         ],
-        "topics": [
-          "strings",
-          "two pointers"
-        ],
+        "topics": ["strings", "two pointers"],
         "signature": {
           "kind": "function",
           "name": "reverseString",
@@ -5519,9 +5597,7 @@
             "explanation": "The result follows directly from the stated rule and the supplied input."
           }
         ],
-        "constraints": [
-          "0 \u003c= s.length \u003c= 10^5"
-        ],
+        "constraints": ["0 \u003c= s.length \u003c= 10^5"],
         "complexity": {
           "time": "O(n)",
           "space": "O(1)"
@@ -5530,10 +5606,7 @@
           "Compare characters from both ends.",
           "Stop as soon as a pair differs."
         ],
-        "topics": [
-          "strings",
-          "palindrome"
-        ],
+        "topics": ["strings", "palindrome"],
         "signature": {
           "kind": "function",
           "name": "isPalindromeString",
@@ -5651,10 +5724,7 @@
           "An integer is odd exactly when its final digit is odd.",
           "Scan from the right and return the prefix ending at the first odd digit."
         ],
-        "topics": [
-          "strings",
-          "greedy"
-        ],
+        "topics": ["strings", "greedy"],
         "signature": {
           "kind": "function",
           "name": "largestOddNumber",
@@ -5773,10 +5843,7 @@
           "Use the first string as a candidate prefix.",
           "Shorten it until every other string starts with it."
         ],
-        "topics": [
-          "strings",
-          "prefix"
-        ],
+        "topics": ["strings", "prefix"],
         "signature": {
           "kind": "function",
           "name": "longestCommonPrefix",
@@ -5894,11 +5961,7 @@
           "Maintain mappings in both directions.",
           "A source character and target character must each map to only one partner."
         ],
-        "topics": [
-          "strings",
-          "hashing",
-          "bijection"
-        ],
+        "topics": ["strings", "hashing", "bijection"],
         "signature": {
           "kind": "function",
           "name": "isIsomorphic",
@@ -6015,10 +6078,7 @@
           "Rotations preserve string length.",
           "If goal is a rotation, it must occur in s concatenated with itself."
         ],
-        "topics": [
-          "strings",
-          "string matching"
-        ],
+        "topics": ["strings", "string matching"],
         "signature": {
           "kind": "function",
           "name": "rotateString",
@@ -6136,11 +6196,7 @@
           "If lengths differ, the strings cannot be anagrams.",
           "Count each character or sort both strings."
         ],
-        "topics": [
-          "strings",
-          "hashing",
-          "frequency counting"
-        ],
+        "topics": ["strings", "hashing", "frequency counting"],
         "signature": {
           "kind": "function",
           "name": "isAnagram",
@@ -6257,11 +6313,7 @@
           "Count each character.",
           "Sort distinct characters by descending frequency, then ascending character code."
         ],
-        "topics": [
-          "strings",
-          "hashing",
-          "sorting"
-        ],
+        "topics": ["strings", "hashing", "sorting"],
         "signature": {
           "kind": "function",
           "name": "frequencySort",

@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "id": "oop",
+    "schemaVersion": 1,
+    "title": "Object-Oriented Programming",
+    "subject": "OOP Concepts",
+    "description": "Beginner-level coding practice covering classes, objects, encapsulation, inheritance, and polymorphism.",
+    "generated": "2026-12-09",
+    "status": "active",
+    "questionCount": 3,
+    "moduleCount": 1,
+    "topicCount": 3,
+    "questionTypes": ["coding"],
+    "supportedLanguages": ["cpp", "java", "python", "javascript"],
+    "defaultLanguage": "cpp",
+    "modules": ["oop-m1"],
+    "source": {
+      "type": "original",
+      "note": "Original Arcanum practice questions."
+    }
+  },
+  "modules": [
+    {
+      "id": "oop-m1",
+      "order": 1,
+      "title": "Object-Oriented Programming Fundamentals",
+      "description": "Learn the foundations of object-oriented programming through practical coding exercises.",
+      "topicIds": ["oop-1-1", "oop-1-2", "oop-1-3"],
+      "questionIds": ["oop-101", "oop-102", "oop-103"]
+    }
+  ],
+  "topics": [
+    {
+      "id": "oop-1-1",
+      "moduleId": "oop-m1",
+      "order": 1,
+      "title": "Classes, Objects and Constructors",
+      "description": "Create classes, initialize objects, and define methods.",
+      "duration": "20 min",
+      "questionIds": ["oop-101"]
+    },
+    {
+      "id": "oop-1-2",
+      "moduleId": "oop-m1",
+      "order": 2,
+      "title": "Encapsulation and Data Hiding",
+      "description": "Protect object data using private attributes and public methods.",
+      "duration": "25 min",
+      "questionIds": ["oop-102"]
+    },
+    {
+      "id": "oop-1-3",
+      "moduleId": "oop-m1",
+      "order": 3,
+      "title": "Inheritance and Method Overriding",
+      "description": "Reuse class functionality through inheritance and override methods.",
+      "duration": "25 min",
+      "questionIds": ["oop-103"]
+    }
+  ],
+  "problems": [
+    {
+      "id": "oop-101",
+      "order": 1,
+      "title": "Create a Student Class",
+      "slug": "create-student-class",
+      "moduleId": "oop-m1",
+      "moduleTitle": "Object-Oriented Programming Fundamentals",
+      "topicId": "oop-1-1",
+      "topicTitle": "Classes, Objects and Constructors",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "20 min",
+      "tags": ["OOP", "Classes", "Objects", "Constructors"],
+      "learningObjectives": [
+        "Understand how to define a class.",
+        "Create objects from a class.",
+        "Initialize object properties using a constructor.",
+        "Implement a method to display object information."
+      ],
+      "content": {
+        "executionMode": "stdin-stdout",
+        "statement": "Create a class named Student that stores a student's name, roll number, and marks. The class must have a constructor to initialize these values and a display method to print the student's details. Read the student's information from input, create a Student object, and display its details.",
+        "problemDescription": [
+          "Create a class named Student.",
+          "The class must contain three attributes: name, rollNumber, and marks.",
+          "Create a constructor that initializes all three attributes.",
+          "Create a method named displayDetails() that prints the student's information.",
+          "In the main program, read the input, create a Student object, and call displayDetails()."
+        ],
+        "inputFormat": "The first line contains the student's name. The second line contains an integer representing the roll number. The third line contains a decimal number representing the marks.",
+        "outputFormat": "Print the student's details in the following format:\nName: <name>\nRoll Number: <rollNumber>\nMarks: <marks>",
+        "examples": [
+          {
+            "id": "sample-1",
+            "input": "Animesh\n101\n87.5",
+            "output": "Name: Animesh\nRoll Number: 101\nMarks: 87.5",
+            "explanation": "A Student object is created with the supplied name, roll number, and marks. Its displayDetails() method prints the stored information."
+          },
+          {
+            "id": "sample-2",
+            "input": "Rahul\n205\n92",
+            "output": "Name: Rahul\nRoll Number: 205\nMarks: 92",
+            "explanation": "The constructor initializes the second student's details and the method displays them."
+          }
+        ],
+        "constraints": [
+          "1 <= length of name <= 50",
+          "1 <= rollNumber <= 100000",
+          "0 <= marks <= 100",
+          "The name contains no spaces."
+        ],
+        "hints": [
+          "Define a class before writing the main function.",
+          "Use a constructor to initialize the attributes.",
+          "Create an object using the constructor.",
+          "Call the displayDetails() method on the object."
+        ],
+        "signature": {
+          "className": "Student",
+          "constructor": "Student(name, rollNumber, marks)",
+          "method": "displayDetails()"
+        },
+        "starterCode": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <iomanip>\nusing namespace std;\n\nclass Student {\nprivate:\n    string name;\n    int rollNumber;\n    double marks;\n\npublic:\n    Student(string n, int r, double m) {\n        // Initialize student details\n    }\n\n    void displayDetails() {\n        // Print student details\n    }\n};\n\nint main() {\n    string name;\n    int rollNumber;\n    double marks;\n\n    cin >> name >> rollNumber >> marks;\n\n    // Create Student object and display details\n\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass Student {\n    private String name;\n    private int rollNumber;\n    private double marks;\n\n    Student(String name, int rollNumber, double marks) {\n        // Initialize student details\n    }\n\n    void displayDetails() {\n        // Print student details\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        String name = sc.next();\n        int rollNumber = sc.nextInt();\n        double marks = sc.nextDouble();\n\n        // Create Student object and display details\n    }\n}",
+          "python": "class Student:\n    def __init__(self, name, roll_number, marks):\n        # Initialize student details\n        pass\n\n    def display_details(self):\n        # Print student details\n        pass\n\n\nname = input().strip()\nroll_number = int(input())\nmarks = float(input())\n\n# Create Student object and display details\n",
+          "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\n\nclass Student {\n    constructor(name, rollNumber, marks) {\n        // Initialize student details\n    }\n\n    displayDetails() {\n        // Print student details\n    }\n}\n\nconst name = input[0];\nconst rollNumber = Number(input[1]);\nconst marks = Number(input[2]);\n\n// Create Student object and display details\n"
+        },
+        "execution": {
+          "mode": "stdin-stdout",
+          "timeLimitMs": 2000,
+          "memoryLimitMb": 128
+        },
+        "comparator": {
+          "type": "exact"
+        },
+        "samples": [
+          {
+            "input": "Animesh\n101\n87.5",
+            "expectedOutput": "Name: Animesh\nRoll Number: 101\nMarks: 87.5"
+          },
+          {
+            "input": "Rahul\n205\n92",
+            "expectedOutput": "Name: Rahul\nRoll Number: 205\nMarks: 92"
+          }
+        ]
+      },
+      "private": {
+        "solutions": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Student {\nprivate:\n    string name;\n    int rollNumber;\n    double marks;\n\npublic:\n    Student(string n, int r, double m) {\n        name = n;\n        rollNumber = r;\n        marks = m;\n    }\n\n    void displayDetails() {\n        cout << \"Name: \" << name << endl;\n        cout << \"Roll Number: \" << rollNumber << endl;\n        cout << \"Marks: \" << marks;\n    }\n};\n\nint main() {\n    string name;\n    int rollNumber;\n    double marks;\n\n    cin >> name >> rollNumber >> marks;\n\n    Student student(name, rollNumber, marks);\n    student.displayDetails();\n\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass Student {\n    private String name;\n    private int rollNumber;\n    private double marks;\n\n    Student(String name, int rollNumber, double marks) {\n        this.name = name;\n        this.rollNumber = rollNumber;\n        this.marks = marks;\n    }\n\n    void displayDetails() {\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Roll Number: \" + rollNumber);\n        System.out.println(\"Marks: \" + java.math.BigDecimal.valueOf(marks).stripTrailingZeros().toPlainString());\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        String name = sc.next();\n        int rollNumber = sc.nextInt();\n        double marks = sc.nextDouble();\n\n        Student student = new Student(name, rollNumber, marks);\n        student.displayDetails();\n\n        sc.close();\n    }\n}",
+          "python": "class Student:\n    def __init__(self, name, roll_number, marks):\n        self.name = name\n        self.roll_number = roll_number\n        self.marks = marks\n\n    def display_details(self):\n        print(f\"Name: {self.name}\")\n        print(f\"Roll Number: {self.roll_number}\")\n        print(f\"Marks: {self.marks:g}\")\n\n\nname = input().strip()\nroll_number = int(input())\nmarks = float(input())\n\nstudent = Student(name, roll_number, marks)\nstudent.display_details()",
+          "javascript": "const fs = require('fs');\nconst input = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\n\nclass Student {\n    constructor(name, rollNumber, marks) {\n        this.name = name;\n        this.rollNumber = Number(rollNumber);\n        this.marks = Number(marks);\n    }\n\n    displayDetails() {\n        console.log(`Name: ${this.name}`);\n        console.log(`Roll Number: ${this.rollNumber}`);\n        console.log(`Marks: ${this.marks}`);\n    }\n}\n\nconst [name, rollNumber, marks] = input;\nconst student = new Student(name, rollNumber, marks);\nstudent.displayDetails();"
+        },
+        "hiddenTests": [
+          {
+            "input": "Aman\n1\n0",
+            "expectedOutput": "Name: Aman\nRoll Number: 1\nMarks: 0"
+          },
+          {
+            "input": "Priya\n99999\n100",
+            "expectedOutput": "Name: Priya\nRoll Number: 99999\nMarks: 100"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oop-102",
+      "order": 2,
+      "title": "Implement a Bank Account",
+      "slug": "implement-bank-account",
+      "moduleId": "oop-m1",
+      "moduleTitle": "Object-Oriented Programming Fundamentals",
+      "topicId": "oop-1-2",
+      "topicTitle": "Encapsulation and Data Hiding",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "25 min",
+      "tags": ["OOP", "Encapsulation", "Private Attributes", "Methods"],
+      "learningObjectives": [
+        "Understand encapsulation.",
+        "Use private attributes to protect data.",
+        "Implement public methods to modify object state.",
+        "Validate deposit and withdrawal operations."
+      ],
+      "content": {
+        "executionMode": "stdin-stdout",
+        "statement": "Create a BankAccount class that stores an account holder's name and balance. The balance must be private. Implement deposit(), withdraw(), and getBalance() methods. A deposit adds money to the balance only when the amount is positive. A withdrawal succeeds only when the amount is positive and does not exceed the current balance. Process a sequence of operations and print the final balance.",
+        "problemDescription": [
+          "Create a class named BankAccount.",
+          "Store the account holder's name and balance as private attributes.",
+          "Implement deposit(amount), which adds a positive amount to the balance.",
+          "Implement withdraw(amount), which subtracts an amount only when it is positive and sufficient funds are available.",
+          "Implement getBalance(), which returns the current balance.",
+          "Read the initial account details and operations, execute them, and print the final balance with two decimal places."
+        ],
+        "inputFormat": "The first line contains the account holder's name. The second line contains the initial balance. The third line contains an integer N representing the number of operations. Each of the next N lines contains an operation and an amount. Operation is either DEPOSIT or WITHDRAW.",
+        "outputFormat": "Print the final balance in this format:\nBalance: <balance>\nThe balance must have exactly two digits after the decimal point.",
+        "examples": [
+          {
+            "id": "sample-1",
+            "input": "Animesh\n1000\n3\nDEPOSIT 500\nWITHDRAW 200\nWITHDRAW 2000",
+            "output": "Balance: 1300.00",
+            "explanation": "The deposit increases the balance to 1500. The first withdrawal reduces it to 1300. The final withdrawal is rejected because the balance is insufficient."
+          },
+          {
+            "id": "sample-2",
+            "input": "Riya\n500\n2\nWITHDRAW 100\nDEPOSIT 250",
+            "output": "Balance: 650.00",
+            "explanation": "The withdrawal reduces the balance to 400 and the deposit increases it to 650."
+          }
+        ],
+        "constraints": [
+          "1 <= length of account holder name <= 50",
+          "0 <= initial balance <= 1000000",
+          "0 <= N <= 100",
+          "0 < amount <= 1000000",
+          "Invalid deposits and withdrawals must not change the balance."
+        ],
+        "hints": [
+          "Keep the balance private.",
+          "Use public methods to access or modify the balance.",
+          "Check the amount before changing the balance.",
+          "Use fixed precision with two decimal places when printing."
+        ],
+        "signature": {
+          "className": "BankAccount",
+          "constructor": "BankAccount(name, initialBalance)",
+          "methods": ["deposit(amount)", "withdraw(amount)", "getBalance()"]
+        },
+        "starterCode": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <iomanip>\nusing namespace std;\n\nclass BankAccount {\nprivate:\n    string name;\n    double balance;\n\npublic:\n    BankAccount(string n, double initialBalance) {\n        // Initialize account\n    }\n\n    void deposit(double amount) {\n        // Add amount when valid\n    }\n\n    void withdraw(double amount) {\n        // Withdraw when valid\n    }\n\n    double getBalance() {\n        // Return current balance\n        return 0;\n    }\n};\n\nint main() {\n    string name, operation;\n    double initialBalance, amount;\n    int n;\n\n    cin >> name >> initialBalance >> n;\n    BankAccount account(name, initialBalance);\n\n    for (int i = 0; i < n; i++) {\n        cin >> operation >> amount;\n        // Process operation\n    }\n\n    cout << fixed << setprecision(2);\n    cout << \"Balance: \" << account.getBalance();\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass BankAccount {\n    private String name;\n    private double balance;\n\n    BankAccount(String name, double initialBalance) {\n        // Initialize account\n    }\n\n    void deposit(double amount) {\n        // Add amount when valid\n    }\n\n    void withdraw(double amount) {\n        // Withdraw when valid\n    }\n\n    double getBalance() {\n        return 0;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        String name = sc.next();\n        double initialBalance = sc.nextDouble();\n        int n = sc.nextInt();\n        BankAccount account = new BankAccount(name, initialBalance);\n\n        for (int i = 0; i < n; i++) {\n            String operation = sc.next();\n            double amount = sc.nextDouble();\n            // Process operation\n        }\n\n        System.out.printf(\"Balance: %.2f\", account.getBalance());\n    }\n}",
+          "python": "class BankAccount:\n    def __init__(self, name, initial_balance):\n        # Initialize account\n        pass\n\n    def deposit(self, amount):\n        # Add amount when valid\n        pass\n\n    def withdraw(self, amount):\n        # Withdraw when valid\n        pass\n\n    def get_balance(self):\n        # Return current balance\n        return 0\n\nname = input().strip()\ninitial_balance = float(input())\nn = int(input())\naccount = BankAccount(name, initial_balance)\n\nfor _ in range(n):\n    operation, amount = input().split()\n    amount = float(amount)\n    # Process operation\n\nprint(f'Balance: {account.get_balance():.2f}')",
+          "javascript": "const fs=require('fs');const lines=fs.readFileSync(0,'utf8').trim().split(/\\r?\\n/);let index=0;\nclass BankAccount {\n    constructor(name, initialBalance) {\n        // Initialize account\n    }\n    deposit(amount) {\n        // Add amount when valid\n    }\n    withdraw(amount) {\n        // Withdraw when valid\n    }\n    getBalance() {\n        return 0;\n    }\n}\nconst name=lines[index++].trim();const initialBalance=Number(lines[index++]);const n=Number(lines[index++]);const account=new BankAccount(name,initialBalance);\nfor(let i=0;i<n;i++){const [operation,amountText]=lines[index++].trim().split(/\\s+/);const amount=Number(amountText); // Process operation\n}\nconsole.log(`Balance: ${account.getBalance().toFixed(2)}`);"
+        },
+        "execution": {
+          "mode": "stdin-stdout",
+          "timeLimitMs": 2000,
+          "memoryLimitMb": 128
+        },
+        "comparator": {
+          "type": "exact"
+        },
+        "samples": [
+          {
+            "input": "Animesh\n1000\n3\nDEPOSIT 500\nWITHDRAW 200\nWITHDRAW 2000",
+            "expectedOutput": "Balance: 1300.00"
+          },
+          {
+            "input": "Riya\n500\n2\nWITHDRAW 100\nDEPOSIT 250",
+            "expectedOutput": "Balance: 650.00"
+          }
+        ]
+      },
+      "private": {
+        "solutions": {
+          "cpp": "#include <iostream>\n#include <iomanip>\n#include <string>\nusing namespace std;\n\nclass BankAccount {\nprivate:\n    string name;\n    double balance;\n\npublic:\n    BankAccount(string n, double initialBalance) {\n        name = n;\n        balance = initialBalance;\n    }\n\n    void deposit(double amount) {\n        if (amount > 0) {\n            balance += amount;\n        }\n    }\n\n    void withdraw(double amount) {\n        if (amount > 0 && amount <= balance) {\n            balance -= amount;\n        }\n    }\n\n    double getBalance() {\n        return balance;\n    }\n};\n\nint main() {\n    string name, operation;\n    double initialBalance, amount;\n    int n;\n\n    cin >> name >> initialBalance >> n;\n    BankAccount account(name, initialBalance);\n\n    for (int i = 0; i < n; i++) {\n        cin >> operation >> amount;\n\n        if (operation == \"DEPOSIT\") {\n            account.deposit(amount);\n        } else if (operation == \"WITHDRAW\") {\n            account.withdraw(amount);\n        }\n    }\n\n    cout << fixed << setprecision(2);\n    cout << \"Balance: \" << account.getBalance();\n\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass BankAccount {\n    private String name;\n    private double balance;\n\n    BankAccount(String name, double initialBalance) {\n        this.name = name;\n        this.balance = initialBalance;\n    }\n\n    void deposit(double amount) {\n        if (amount > 0) {\n            balance += amount;\n        }\n    }\n\n    void withdraw(double amount) {\n        if (amount > 0 && amount <= balance) {\n            balance -= amount;\n        }\n    }\n\n    double getBalance() {\n        return balance;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        String name = sc.next();\n        double initialBalance = sc.nextDouble();\n        int n = sc.nextInt();\n\n        BankAccount account = new BankAccount(name, initialBalance);\n\n        for (int i = 0; i < n; i++) {\n            String operation = sc.next();\n            double amount = sc.nextDouble();\n\n            if (operation.equals(\"DEPOSIT\")) {\n                account.deposit(amount);\n            } else if (operation.equals(\"WITHDRAW\")) {\n                account.withdraw(amount);\n            }\n        }\n\n        System.out.printf(\"Balance: %.2f\", account.getBalance());\n        sc.close();\n    }\n}",
+          "python": "class BankAccount:\n    def __init__(self, name, initial_balance):\n        self.name = name\n        self.__balance = initial_balance\n\n    def deposit(self, amount):\n        if amount > 0:\n            self.__balance += amount\n\n    def withdraw(self, amount):\n        if 0 < amount <= self.__balance:\n            self.__balance -= amount\n\n    def get_balance(self):\n        return self.__balance\n\n\nname = input().strip()\ninitial_balance = float(input())\nn = int(input())\n\naccount = BankAccount(name, initial_balance)\n\nfor _ in range(n):\n    operation, amount = input().split()\n    amount = float(amount)\n\n    if operation == \"DEPOSIT\":\n        account.deposit(amount)\n    elif operation == \"WITHDRAW\":\n        account.withdraw(amount)\n\nprint(f\"Balance: {account.get_balance():.2f}\")",
+          "javascript": "const fs = require('fs');\nconst lines = fs.readFileSync(0, 'utf8').trim().split(/\\r?\\n/);\nlet index = 0;\n\nclass BankAccount {\n    #balance;\n\n    constructor(name, initialBalance) {\n        this.name = name;\n        this.#balance = initialBalance;\n    }\n\n    deposit(amount) {\n        if (amount > 0) {\n            this.#balance += amount;\n        }\n    }\n\n    withdraw(amount) {\n        if (amount > 0 && amount <= this.#balance) {\n            this.#balance -= amount;\n        }\n    }\n\n    getBalance() {\n        return this.#balance;\n    }\n}\n\nconst name = lines[index++].trim();\nconst initialBalance = Number(lines[index++]);\nconst n = Number(lines[index++]);\n\nconst account = new BankAccount(name, initialBalance);\n\nfor (let i = 0; i < n; i++) {\n    const [operation, amountText] = lines[index++].trim().split(/\\s+/);\n    const amount = Number(amountText);\n\n    if (operation === \"DEPOSIT\") {\n        account.deposit(amount);\n    } else if (operation === \"WITHDRAW\") {\n        account.withdraw(amount);\n    }\n}\n\nconsole.log(`Balance: ${account.getBalance().toFixed(2)}`);"
+        },
+        "hiddenTests": [
+          {
+            "input": "Aman\n0\n2\nWITHDRAW 10\nDEPOSIT 50",
+            "expectedOutput": "Balance: 50.00"
+          },
+          {
+            "input": "Neha\n100\n3\nDEPOSIT 0\nWITHDRAW 100\nWITHDRAW 1",
+            "expectedOutput": "Balance: 0.00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oop-103",
+      "order": 3,
+      "title": "Employee Salary Using Inheritance",
+      "slug": "employee-salary-inheritance",
+      "moduleId": "oop-m1",
+      "moduleTitle": "Object-Oriented Programming Fundamentals",
+      "topicId": "oop-1-3",
+      "topicTitle": "Inheritance and Method Overriding",
+      "questionType": "coding",
+      "difficulty": "Easy",
+      "difficultySource": "Arcanum",
+      "platform": "arcanum",
+      "premium": false,
+      "duration": "25 min",
+      "tags": ["OOP", "Inheritance", "Method Overriding", "Polymorphism"],
+      "learningObjectives": [
+        "Create a base class and a derived class.",
+        "Reuse properties through inheritance.",
+        "Override a base class method.",
+        "Calculate a derived class value."
+      ],
+      "content": {
+        "executionMode": "stdin-stdout",
+        "statement": "Create a base class Employee that stores an employee's name and base salary. Create a derived class Manager that inherits from Employee and stores an additional bonus. Override the calculateSalary() method in Manager so that it returns the base salary plus the bonus. Read the employee details and print the manager's total salary.",
+        "problemDescription": [
+          "Create a base class named Employee with name and baseSalary attributes.",
+          "Create a constructor to initialize the base class attributes.",
+          "Implement calculateSalary() in Employee to return the base salary.",
+          "Create a derived class named Manager that inherits from Employee.",
+          "Add a bonus attribute to Manager.",
+          "Override calculateSalary() in Manager to return base salary plus bonus.",
+          "Read the input, create a Manager object, and print the total salary."
+        ],
+        "inputFormat": "The first line contains the manager's name. The second line contains the base salary. The third line contains the bonus.",
+        "outputFormat": "Print the manager's name and total salary:\nName: <name>\nTotal Salary: <totalSalary>",
+        "examples": [
+          {
+            "id": "sample-1",
+            "input": "Animesh\n30000\n5000",
+            "output": "Name: Animesh\nTotal Salary: 35000",
+            "explanation": "The Manager class inherits the base salary from Employee and adds its bonus by overriding calculateSalary()."
+          },
+          {
+            "id": "sample-2",
+            "input": "Riya\n45000\n7500",
+            "output": "Name: Riya\nTotal Salary: 52500",
+            "explanation": "The total salary is calculated by adding 45000 and 7500."
+          }
+        ],
+        "constraints": [
+          "1 <= length of name <= 50",
+          "0 <= baseSalary <= 10000000",
+          "0 <= bonus <= 10000000",
+          "The name contains no spaces."
+        ],
+        "hints": [
+          "Create Employee as the parent class.",
+          "Use extends in Java and JavaScript, or public inheritance in C++.",
+          "Call the parent constructor from the Manager constructor.",
+          "Override calculateSalary() in the Manager class."
+        ],
+        "signature": {
+          "baseClass": "Employee",
+          "derivedClass": "Manager",
+          "methods": ["Employee.calculateSalary()", "Manager.calculateSalary()"]
+        },
+        "starterCode": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Employee {\nprotected:\n    string name;\n    int baseSalary;\n\npublic:\n    Employee(string n, int salary) {\n        // Initialize employee\n    }\n\n    virtual int calculateSalary() {\n        // Return base salary\n        return 0;\n    }\n};\n\nclass Manager : public Employee {\nprivate:\n    int bonus;\n\npublic:\n    Manager(string n, int salary, int b) : Employee(n, salary) {\n        // Initialize bonus\n    }\n\n    int calculateSalary() override {\n        // Return base salary plus bonus\n        return 0;\n    }\n\n    void display() {\n        cout << \"Name: \" << name << endl;\n        cout << \"Total Salary: \" << calculateSalary();\n    }\n};\n\nint main() {\n    string name;\n    int salary, bonus;\n    cin >> name >> salary >> bonus;\n    // Create Manager object and display details\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass Employee {\n    protected String name;\n    protected int baseSalary;\n\n    Employee(String name, int baseSalary) {\n        // Initialize employee\n    }\n\n    int calculateSalary() {\n        return 0;\n    }\n}\n\nclass Manager extends Employee {\n    private int bonus;\n\n    Manager(String name, int salary, int bonus) {\n        super(name, salary);\n        // Initialize bonus\n    }\n\n    @Override\n    int calculateSalary() {\n        // Return base salary plus bonus\n        return 0;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        String name = sc.next();\n        int salary = sc.nextInt();\n        int bonus = sc.nextInt();\n        // Create Manager object and print details\n    }\n}",
+          "python": "class Employee:\n    def __init__(self, name, base_salary):\n        # Initialize employee\n        pass\n\n    def calculate_salary(self):\n        return 0\n\nclass Manager(Employee):\n    def __init__(self, name, base_salary, bonus):\n        super().__init__(name, base_salary)\n        # Initialize bonus\n        pass\n\n    def calculate_salary(self):\n        # Return base salary plus bonus\n        return 0\n\nname = input().strip()\nsalary = int(input())\nbonus = int(input())\n# Create Manager object and print details\n",
+          "javascript": "const fs = require('fs');\nconst [name, salary, bonus] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\n\nclass Employee {\n    constructor(name, baseSalary) {\n        // Initialize employee\n    }\n    calculateSalary() {\n        return 0;\n    }\n}\n\nclass Manager extends Employee {\n    constructor(name, salary, bonus) {\n        super(name, Number(salary));\n        // Initialize bonus\n    }\n    calculateSalary() {\n        // Return base salary plus bonus\n        return 0;\n    }\n}\n\n// Create Manager object and print details\n"
+        },
+        "execution": {
+          "mode": "stdin-stdout",
+          "timeLimitMs": 2000,
+          "memoryLimitMb": 128
+        },
+        "comparator": {
+          "type": "exact"
+        },
+        "samples": [
+          {
+            "input": "Animesh\n30000\n5000",
+            "expectedOutput": "Name: Animesh\nTotal Salary: 35000"
+          },
+          {
+            "input": "Riya\n45000\n7500",
+            "expectedOutput": "Name: Riya\nTotal Salary: 52500"
+          }
+        ]
+      },
+      "private": {
+        "solutions": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Employee {\nprotected:\n    string name;\n    int baseSalary;\n\npublic:\n    Employee(string n, int salary) {\n        name = n;\n        baseSalary = salary;\n    }\n\n    virtual int calculateSalary() {\n        return baseSalary;\n    }\n};\n\nclass Manager : public Employee {\nprivate:\n    int bonus;\n\npublic:\n    Manager(string n, int salary, int b) : Employee(n, salary) {\n        bonus = b;\n    }\n\n    int calculateSalary() override {\n        return baseSalary + bonus;\n    }\n\n    void display() {\n        cout << \"Name: \" << name << endl;\n        cout << \"Total Salary: \" << calculateSalary();\n    }\n};\n\nint main() {\n    string name;\n    int salary, bonus;\n\n    cin >> name >> salary >> bonus;\n\n    Manager manager(name, salary, bonus);\n    manager.display();\n\n    return 0;\n}",
+          "java": "import java.util.Scanner;\n\nclass Employee {\n    protected String name;\n    protected int baseSalary;\n\n    Employee(String name, int baseSalary) {\n        this.name = name;\n        this.baseSalary = baseSalary;\n    }\n\n    int calculateSalary() {\n        return baseSalary;\n    }\n}\n\nclass Manager extends Employee {\n    private int bonus;\n\n    Manager(String name, int salary, int bonus) {\n        super(name, salary);\n        this.bonus = bonus;\n    }\n\n    @Override\n    int calculateSalary() {\n        return baseSalary + bonus;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        String name = sc.next();\n        int salary = sc.nextInt();\n        int bonus = sc.nextInt();\n\n        Manager manager = new Manager(name, salary, bonus);\n\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Total Salary: \" + manager.calculateSalary());\n\n        sc.close();\n    }\n}",
+          "python": "class Employee:\n    def __init__(self, name, base_salary):\n        self.name = name\n        self.base_salary = base_salary\n\n    def calculate_salary(self):\n        return self.base_salary\n\n\nclass Manager(Employee):\n    def __init__(self, name, base_salary, bonus):\n        super().__init__(name, base_salary)\n        self.bonus = bonus\n\n    def calculate_salary(self):\n        return self.base_salary + self.bonus\n\n\nname = input().strip()\nsalary = int(input())\nbonus = int(input())\n\nmanager = Manager(name, salary, bonus)\n\nprint(f\"Name: {manager.name}\")\nprint(f\"Total Salary: {manager.calculate_salary()}\")",
+          "javascript": "const fs = require('fs');\nconst [name, salaryText, bonusText] = fs.readFileSync(0, 'utf8').trim().split(/\\s+/);\n\nclass Employee {\n    constructor(name, baseSalary) {\n        this.name = name;\n        this.baseSalary = baseSalary;\n    }\n\n    calculateSalary() {\n        return this.baseSalary;\n    }\n}\n\nclass Manager extends Employee {\n    constructor(name, salary, bonus) {\n        super(name, Number(salary));\n        this.bonus = Number(bonus);\n    }\n\n    calculateSalary() {\n        return this.baseSalary + this.bonus;\n    }\n}\n\nconst manager = new Manager(name, salaryText, bonusText);\n\nconsole.log(`Name: ${manager.name}`);\nconsole.log(`Total Salary: ${manager.calculateSalary()}`);"
+        },
+        "hiddenTests": [
+          {
+            "input": "Aman\n0\n0",
+            "expectedOutput": "Name: Aman\nTotal Salary: 0"
+          },
+          {
+            "input": "Priya\n10000000\n10000000",
+            "expectedOutput": "Name: Priya\nTotal Salary: 20000000"
+          }
+        ]
+      }
+    }
+  ]
+}

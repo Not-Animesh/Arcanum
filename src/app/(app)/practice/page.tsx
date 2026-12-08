@@ -4,6 +4,10 @@ import type { Metadata } from "next";
 import { PageContainer } from "@/components/layout/page-container";
 import { PageHeading } from "@/components/layout/page-heading";
 import { PracticeView } from "@/features/practice/components/practice-view";
+import {
+  getPublicDBMSProblems,
+  getPublicOOPProblems,
+} from "@/features/practice/lib/sheets/server";
 
 export const metadata: Metadata = {
   title: "Practice",
@@ -12,27 +16,24 @@ export const metadata: Metadata = {
 };
 
 export default function PracticePage() {
+  const dbmsProblems = getPublicDBMSProblems();
+  const oopProblems = getPublicOOPProblems();
+
   return (
     <PageContainer>
       <PageHeading
-        eyebrow={
-          <p className="flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">
-            <span className="size-1.5 rounded-full bg-foreground/60" />
-            Adaptive Practice
-          </p>
-        }
         title="Practice"
-        description="Solve curated problems to strengthen your algorithmic skills, database queries, and core computer science fundamentals."
+        description="Build your problem-solving skills with structured practice."
       />
 
       <React.Suspense
         fallback={
-          <div className="rounded-xl border p-8 text-center text-xs text-muted-foreground">
-            Loading practice catalog...
+          <div className="py-8 text-sm text-muted-foreground">
+            Loading practice questions...
           </div>
         }
       >
-        <PracticeView />
+        <PracticeView dbmsProblems={dbmsProblems} oopProblems={oopProblems} />
       </React.Suspense>
     </PageContainer>
   );
