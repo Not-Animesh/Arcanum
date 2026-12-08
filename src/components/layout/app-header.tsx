@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -6,6 +5,8 @@ import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useTheme } from "next-themes";
 import { Laptop, Moon, Sun } from "lucide-react";
+
+import { Show, SignInButton, SignUpButton, UserButton } from "@clerk/nextjs";
 
 import {
   Breadcrumb,
@@ -47,6 +48,7 @@ export function AppHeader({ actions, className }: AppHeaderProps) {
   const pathname = usePathname() || "/dashboard";
   const searchParams = useSearchParams();
   const selectedSubject = searchParams.get("subject");
+
   const { theme, setTheme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = React.useState(false);
 
@@ -89,10 +91,7 @@ export function AppHeader({ actions, className }: AppHeaderProps) {
     >
       <SidebarTrigger className="size-9 shrink-0 rounded-md text-muted-foreground hover:bg-accent hover:text-accent-foreground" />
 
-      <div
-        className="h-5 w-px shrink-0 bg-border/70"
-        aria-hidden="true"
-      />
+      <div className="h-5 w-px shrink-0 bg-border/70" aria-hidden="true" />
 
       <div className="min-w-0 flex-1">
         <Breadcrumb>
@@ -128,6 +127,39 @@ export function AppHeader({ actions, className }: AppHeaderProps) {
       <div className="ml-auto flex shrink-0 items-center gap-2">
         {actions}
 
+        {/* Signed-out users */}
+        <Show when="signed-out">
+          <div className="flex items-center gap-2">
+            <SignInButton mode="redirect">
+              <Button
+                variant="ghost"
+                size="sm"
+                className="h-9 cursor-pointer px-3"
+              >
+                Sign in
+              </Button>
+            </SignInButton>
+
+            <SignUpButton mode="redirect">
+              <Button size="sm" className="h-9 cursor-pointer px-3">
+                Get started
+              </Button>
+            </SignUpButton>
+          </div>
+        </Show>
+
+        {/* Signed-in users */}
+        <Show when="signed-in">
+          <UserButton
+            appearance={{
+              elements: {
+                avatarBox: "size-9",
+              },
+            }}
+          />
+        </Show>
+
+        {/* Theme Toggle */}
         <Button
           type="button"
           variant="ghost"
